@@ -38,7 +38,7 @@
         texto.classList.remove('is-saliendo');
         programar();
       }, 300);
-    }, 1200);
+    }, 1700);
   }
   function actualizarBoton() {
     boton.textContent = pausado ? '▶' : 'Ⅱ';
