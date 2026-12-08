@@ -37,8 +37,8 @@
         texto.textContent = frases[indice];
         texto.classList.remove('is-saliendo');
         programar();
-      }, movimientoReducido.matches ? 500 : 750);
-    }, 4200 + (indice % 3) * 400);
+      }, 300);
+    }, 1200);
   }
   function actualizarBoton() {
     boton.textContent = pausado ? '▶' : 'Ⅱ';
