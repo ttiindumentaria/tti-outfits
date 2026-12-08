@@ -143,6 +143,7 @@
   var ladoDestello = false;
   var coloresDestello = ['dorado', 'plateado', 'rojo', 'verde', 'azul'];
   var colorDestello = 0;
+  var zonaDestello = 0;
   function lanzarDestello() {
     clearTimeout(proximoDestello);
     if (!document.hidden) {
@@ -158,7 +159,10 @@
         fuego.addEventListener('load', function() { fuego.classList.add('is-cargado'); });
         fuego.addEventListener('error', function() { fuego.remove(); });
         fuego.style.left = (ladoDestello ? 84 : 12) + '%';
-        fuego.style.top = (20 + Math.random() * 48) + '%';
+        // En cada diez destellos, siete arriba y tres en el resto.
+        var arriba = zonaDestello !== 2 && zonaDestello !== 5 && zonaDestello !== 8;
+        fuego.style.top = (arriba ? 8 + Math.random() * 24 : 38 + Math.random() * 48) + '%';
+        zonaDestello = (zonaDestello + 1) % 10;
         ladoDestello = !ladoDestello;
         fondo.appendChild(fuego);
         fuego.addEventListener('animationend', function(evento) {
