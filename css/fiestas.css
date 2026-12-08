@@ -1,0 +1,216 @@
+/* Detalles de fiestas: sin ocupar controles ni modificar las calculadoras. */
+.fiestas-detalle {
+  display: block;
+  width: 138px;
+  height: 30px;
+  margin: 0 auto 14px;
+  background: url('../icons/fiestas.svg') center / contain no-repeat;
+  pointer-events: none;
+}
+.talle-header-content .fiestas-detalle { margin: 18px auto 0; }
+
+/* Un marco de ramas para que la portada tenga más clima navideño. */
+.welcome { position: relative; isolation: isolate; overflow: hidden; }
+.welcome::before, .welcome::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  width: clamp(185px, 31vw, 390px);
+  height: clamp(200px, 34vw, 420px);
+  background: url('../img/navidad-pino-real.png') top left / contain no-repeat;
+  pointer-events: none;
+  z-index: -1;
+  opacity: 1;
+}
+.welcome::before { left: -12px; transform: rotate(-4deg); transform-origin: top left; }
+.welcome::after { right: -12px; top: -18px; width: clamp(165px, 27vw, 340px); transform: scaleX(-1) rotate(-4deg); transform-origin: center top; opacity: 1; }
+.welcome-card > .fiestas-detalle { display: none; }
+.welcome-logo { margin-top: 42px; }
+.welcome-actions { position: relative; max-width: 420px; gap: 22px; }
+.welcome-cta, .result-premium-actions > a, .result-premium-actions > .btn-ver-promos {
+  position: relative;
+  overflow: visible;
+}
+.fiestas-tira {
+  position: absolute;
+  top: -20px;
+  left: -22px;
+  width: calc(100% + 44px);
+  height: calc(100% + 52px);
+  pointer-events: none;
+  overflow: visible;
+  z-index: 2;
+}
+.result-premium-actions { position: relative; gap: 22px; margin-bottom: 24px; }
+.fiestas-mensajes {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  max-width: 420px;
+  height: 118px;
+  margin: -20px 0 26px;
+  padding: 8px 10px 26px;
+}
+.fiestas-frase {
+  margin: 0;
+  color: #fff4dc;
+  text-shadow: 0 0 10px #ffd28a38, 0 0 24px #e9ac4c20;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.6;
+  text-align: center;
+  opacity: 1;
+  transition: opacity 950ms ease-out;
+}
+.fiestas-frase.is-saliendo { opacity: 0; transition-duration: 450ms; transition-timing-function: ease-in; }
+.fiestas-pausa {
+  position: absolute;
+  bottom: 2px;
+  right: 0;
+  width: 44px;
+  height: 30px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #c7bcaa;
+  cursor: pointer;
+  font: 12px 'Montserrat', sans-serif;
+  opacity: .4;
+}
+.fiestas-pausa:hover, .fiestas-pausa:focus-visible { opacity: 1; background: #ffffff0a; }
+@media (max-width: 480px) {
+  .welcome { padding-top: 48px; }
+  .welcome::before, .welcome::after { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fiestas-frase { transition: opacity 250ms ease !important; }
+}
+
+.welcome-actions { margin-bottom: 16px; }
+
+/* Follaje fotográfico e iluminación ambiental cálida. */
+.welcome {
+  background-color: #111111;
+  background-image:
+    radial-gradient(ellipse 350px 230px at 50% 0, #bd883018, transparent 75%),
+    radial-gradient(ellipse 170px 380px at 0 48%, #d8a6500d, transparent 75%),
+    radial-gradient(ellipse 170px 380px at 100% 68%, #d8a6500d, transparent 75%);
+}
+.welcome::before, .welcome::after { filter: drop-shadow(0 3px 12px #0005); }
+.talle-header-content .fiestas-detalle { display: none; }
+.talle-header-premium { position: relative; isolation: isolate; overflow: hidden; }
+.talle-header-content { position: relative; z-index: 1; }
+.talle-header-premium::after {
+  content: '';
+  position: absolute;
+  top: -14px;
+  right: -10px;
+  width: 145px;
+  height: 145px;
+  background: url('../img/navidad-pino-real.png') top left / contain no-repeat;
+  transform: scaleX(-1);
+  opacity: .65;
+  pointer-events: none;
+  z-index: 0;
+}
+.welcome-actions::before {
+  content: '';
+  position: absolute;
+  inset: -32px -24px;
+  background: radial-gradient(ellipse at center, #e6bd7410, transparent 72%);
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* Prueba de ambiente festivo en el fondo completo, sin animación. */
+:root {
+  --fiestas-bokeh:
+    radial-gradient(circle 3px at 7% 13%, #ffe3a073, #eac16a12 65%, transparent 100%),
+    radial-gradient(circle 11px at 92% 23%, #e9bd562e, transparent 100%),
+    radial-gradient(circle 4px at 15% 39%, #ffda8861, transparent 100%),
+    radial-gradient(circle 19px at 3% 57%, #c3a05b20, transparent 100%),
+    radial-gradient(circle 5px at 88% 49%, #f9d79561, transparent 100%),
+    radial-gradient(circle 12px at 95% 74%, #edc77930, transparent 100%),
+    radial-gradient(circle 3px at 9% 82%, #ffe3a070, transparent 100%),
+    radial-gradient(circle 5px at 76% 91%, #f9d79552, transparent 100%),
+    radial-gradient(circle 16px at 27% 96%, #bca05c20, transparent 100%),
+    radial-gradient(circle 2px at 22% 24%, #ffefc56b, transparent 100%),
+    radial-gradient(circle 2px at 81% 35%, #ffefc566, transparent 100%),
+    radial-gradient(circle 2px at 19% 68%, #ffefc55e, transparent 100%);
+}
+.welcome {
+  background-color: #101411;
+  background-image:
+    radial-gradient(ellipse 48% 60% at 0 38%, #29422f66, transparent 85%),
+    radial-gradient(ellipse 55% 45% at 100% 88%, #5c303128, transparent 80%),
+    radial-gradient(ellipse 70% 35% at 50% 0, #c89c421a, transparent 80%),
+    var(--fiestas-bokeh);
+  background-attachment: fixed;
+}
+body, .talle-screen {
+  background-color: #f6f4ee;
+  background-image:
+    radial-gradient(ellipse 40% 65% at 0 15%, #718b7015, transparent 85%),
+    radial-gradient(ellipse 50% 45% at 100% 90%, #bd965520, transparent 85%),
+    var(--fiestas-bokeh);
+  background-attachment: fixed;
+}
+.talle-card { background-color: #fff; }
+.promos-dialog::backdrop { background: #0c1710b8; backdrop-filter: blur(3px); }
+@media (max-width: 480px) {
+  .welcome {
+    background-image:
+      radial-gradient(ellipse 70% 70% at 0 45%, #29422f4d, transparent 85%),
+      radial-gradient(ellipse 65% 40% at 100% 85%, #5c303125, transparent 85%),
+      var(--fiestas-bokeh);
+  }
+}
+
+/* Fuegos artificiales tenues, siempre por detrás de la interfaz. */
+.talle-screen { position: relative; isolation: isolate; }
+.fiestas-fuegos {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: -1;
+}
+.fiestas-fuego {
+  position: absolute;
+  width: clamp(185px, 28vw, 340px);
+  height: auto;
+  aspect-ratio: 1;
+  overflow: visible;
+  object-fit: contain;
+  mix-blend-mode: screen;
+  opacity: 0;
+  animation: fiestas-destello 2800ms ease-out both;
+}
+.talle-screen .fiestas-fuego { mix-blend-mode: multiply; }
+@keyframes fiestas-destello {
+  0% { opacity: 0; transform: translate(-50%, -50%) scale(.45); }
+  18% { opacity: .48; }
+  44% { opacity: .34; }
+  100% { opacity: 0; transform: translate(-50%, -50%) scale(1.15); }
+}
+@keyframes fiestas-destello-reducido {
+  0%, 100% { opacity: 0; }
+  30%, 45% { opacity: .38; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fiestas-fuego {
+    transform: translate(-50%, -50%);
+    animation: fiestas-destello-reducido 2800ms ease-out both;
+  }
+}
+
+.fiestas-fuego { animation-play-state: paused; }
+.fiestas-fuego.is-cargado { animation-play-state: running; }
+
+/* El mismo destello fotográfico alterna cinco tonos. */
+.fiestas-fuego--dorado { filter: none; }
+.fiestas-fuego--plateado { filter: saturate(0) brightness(1.25); }
+.fiestas-fuego--rojo { filter: hue-rotate(-42deg) saturate(2.4); }
+.fiestas-fuego--verde { filter: hue-rotate(75deg) saturate(1.7); }
+.fiestas-fuego--azul { filter: hue-rotate(175deg) saturate(1.9); }

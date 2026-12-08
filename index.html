@@ -19,15 +19,21 @@
 <link rel="stylesheet" href="css/modal.css">
 <link rel="stylesheet" href="css/redesign.css">
 <link rel="stylesheet" href="css/tienda.css?v=5">
+<link rel="stylesheet" href="css/fiestas.css?v=12">
 </head>
 <body class="is-loading">
 
   <div id="app-container">
     <div id="welcomeScreen" class="welcome">
       <div class="welcome-card">
+        <span class="fiestas-detalle" aria-hidden="true"></span>
         <div class="welcome-logo">TETELESTAI</div>
         <h1 class="welcome-main-title">Encontrá tu talle TTi</h1>
         <p class="welcome-description">Compará las medidas con una prenda que ya te quede bien.</p>
+        <div class="fiestas-mensajes">
+          <p id="fiestasFrase" class="fiestas-frase">En estas fiestas, enfocate en lo esencial.</p>
+          <button id="fiestasPausa" class="fiestas-pausa" type="button" aria-label="Pausar frases de fiestas" aria-pressed="false">Ⅱ</button>
+        </div>
         
         <div class="welcome-actions">
           <button class="welcome-cta" onclick="irATalleRemera()">
@@ -70,6 +76,7 @@
           <div class="talle-header-content">
             <h2 class="talle-header-title">Tu remera TTi empieza por el talle correcto</h2>
             <p class="talle-header-subtitle">Calculá tu talle en menos de un minuto.</p>
+            <span class="fiestas-detalle" aria-hidden="true"></span>
           </div>
         </div>
       </div>
@@ -160,6 +167,7 @@
           <div class="talle-header-content">
             <h2 class="talle-header-title">Tu remera oversize TTi empieza por el talle correcto</h2>
             <p class="talle-header-subtitle">Calculá tu talle en menos de un minuto.</p>
+            <span class="fiestas-detalle" aria-hidden="true"></span>
           </div>
         </div>
       </div>
@@ -268,6 +276,7 @@
           <div class="talle-header-content">
             <h2 class="talle-header-title">Tu jogger TTi empieza por el talle correcto</h2>
             <p class="talle-header-subtitle">Calculá tu talle en menos de un minuto.</p>
+            <span class="fiestas-detalle" aria-hidden="true"></span>
           </div>
         </div>
       </div>
@@ -372,6 +381,7 @@
           <div class="talle-header-content">
             <h2 class="talle-header-title">Tu bermuda TTi empieza por el talle correcto</h2>
             <p class="talle-header-subtitle">Calculá tu talle en menos de un minuto.</p>
+            <span class="fiestas-detalle" aria-hidden="true"></span>
           </div>
         </div>
       </div>
@@ -484,6 +494,7 @@
   <script src="js/calcular-talles.js?v=tienda-1"></script>
   <script src="js/app.js"></script>
   <script src="js/promos.js?v=tienda-2"></script>
+  <script src="js/fiestas.js?v=10"></script>
 
     <script>
       // Lógica del Modal de Imagen
