@@ -58,7 +58,9 @@ document.addEventListener('click',e=>{if(returnFromCalculator&&e.target.closest(
 document.getElementById('outfitVolverCalculadora').onclick=returnToLook;
 root.addEventListener('change',e=>{
  const select=e.target.closest('select');if(!select)return;
- const id=select.id,group=select.dataset.group;
+ const group=select.dataset.group;
+ // Cerrar el selector nativo antes de actualizar; reenfocarlo lo reabre en celulares.
+ select.blur();
  let changed=false;
  if(select.dataset.familySelect){
   const current=product(group),family=select.value;
@@ -66,7 +68,7 @@ root.addEventListener('change',e=>{
   if(p)changed=elegirPrenda(state,group,p.id,products);
  }else if(select.dataset.productSelect)changed=elegirPrenda(state,group,select.value,products);
  else if(select.dataset.accessorySelect)changed=elegirAccesorio(state,select.dataset.accessorySelect,select.value);
- if(changed){render();update();document.getElementById(id)?.focus({preventScroll:true});}
+ if(changed){render();update();}
 });
 root.addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;
