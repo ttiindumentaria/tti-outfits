@@ -8,6 +8,15 @@ const root=document.getElementById('outfitScreen'),panel=root.querySelector('#ou
 const status=root.querySelector('#outfitEstado'),entry=document.getElementById('outfitEntrar');
 const storageKey='tti-uno-modelo-unico-v3';
 let products,state,view,biblioteca,returnFromCalculator=false,editorTab='top';
+let layoutWidth=0;
+function stabilizeMobileLayout(){
+  // Las barras del navegador cambian la altura al deslizar. Recalcular solo al cambiar el ancho.
+  if(layoutWidth===window.innerWidth)return;
+  layoutWidth=window.innerWidth;
+  root.style.setProperty('--ou-screen-height',window.innerHeight+'px');
+  root.classList.toggle('is-compact-mobile',layoutWidth<600&&window.innerHeight<=700);
+}
+window.addEventListener('resize',stabilizeMobileLayout);
 const NOMBRES={clasica:'Clásica',oversize:'Oversize',larga:'Manga larga',bermuda:'Bermuda',liso:'Jogger liso',cargo:'Cargo'};
 const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const product=group=>products.find(p=>p.id===state[group+'Id']);
@@ -42,7 +51,7 @@ function update(){
 function step(value){
   state.step=Math.max(2,Math.min(3,value));render();save();root.querySelector('.ou-editor').scrollTop=0;
 }
-function show(){if(!products)return;TTI.nav.ocultarTodas();root.style.display='grid';location.hash='outfit';render();update();window.scrollTo(0,0);}
+function show(){if(!products)return;stabilizeMobileLayout();TTI.nav.ocultarTodas();root.style.display='grid';location.hash='outfit';render();update();window.scrollTo(0,0);}
 function calculate(group){
   save();returnFromCalculator=true;
   const family=product(group).family,screens={clasica:'talleRemeraScreen',oversize:'talleOversizeScreen',larga:'talleRemeraScreen',bermuda:'talleBermudaScreen',liso:'talleJoggerScreen',cargo:'talleJoggerScreen'};
