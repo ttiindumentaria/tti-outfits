@@ -1,6 +1,6 @@
 import {esSuperior} from './outfit-unico.js?v=2';
 import {FAMILIAS} from './outfit-estado.js';
-import {prepararFotografia} from './outfit-unico-vista.js?v=4';
+import {prepararFotografia} from './outfit-unico-vista.js?v=5';
 
 export function crearBiblioteca(root,products,onChoose){
  const dialog=document.createElement('dialog');dialog.className='ou-library-dialog';dialog.setAttribute('aria-label','Todas las prendas');

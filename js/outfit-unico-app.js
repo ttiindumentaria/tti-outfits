@@ -1,8 +1,8 @@
 import {PRENDAS,verificarCatalogo} from './outfit-modelos.js';
 import {MODELO_UNICO,ACCESORIOS,seleccionUnica,esSuperior,elegirPrenda,elegirAccesorio} from './outfit-unico.js?v=2';
-import {FAMILIAS,PALETA} from './outfit-estado.js';
-import {crearVista} from './outfit-unico-vista.js?v=4';
-import {crearBiblioteca} from './outfit-unico-biblioteca.js?v=3';
+import {FAMILIAS} from './outfit-estado.js';
+import {crearVista} from './outfit-unico-vista.js?v=5';
+import {crearBiblioteca} from './outfit-unico-biblioteca.js?v=4';
 
 const root=document.getElementById('outfitScreen'),panel=root.querySelector('#outfitPanel');
 const status=root.querySelector('#outfitEstado'),entry=document.getElementById('outfitEntrar');
@@ -12,18 +12,18 @@ const NOMBRES={clasica:'Clásica',oversize:'Oversize',larga:'Manga larga',bermud
 const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const product=group=>products.find(p=>p.id===state[group+'Id']);
 const seleccionInicial=()=>seleccionUnica(null,products);
-const NOTAS={clasica:'Calce clásico, cómodo para todos los días.',oversize:'Hombros caídos y un calce más amplio y relajado.',larga:'Mangas largas y calce clásico.',bermuda:'Corte chino, largo a mitad de la rodilla y bolsillos laterales.',liso:'Pierna lisa, cintura elástica y puños en los tobillos.',cargo:'Bolsillos cargo laterales, cintura elástica y puños en los tobillos.'};
 function save(){try{localStorage.setItem(storageKey,JSON.stringify(state));}catch{root.querySelector('#outfitGuardado').textContent='Tu navegador no permite guardar el look. Podés seguir probándolo durante esta visita.';}}
-function accessories(key,title){return `<fieldset class="ou-fieldset"><legend>${title}</legend><div class="ou-color-options">${ACCESORIOS[key].map(o=>`<button type="button" class="ou-color-option ${state[key]===o.id?'is-selected':''}" data-accessory="${key}" data-value="${o.id}" aria-pressed="${state[key]===o.id}">${o.color?`<i class="ou-swatch" style="--swatch:${o.color}" aria-hidden="true"></i>`:''}${o.label}</button>`).join('')}</div></fieldset>`;}
+function accessories(key,title){return `<label class="ou-select-field" for="outfit-${key}"><span>${title}</span><select id="outfit-${key}" data-accessory-select="${key}">${ACCESORIOS[key].map(o=>`<option value="${o.id}" ${state[key]===o.id?'selected':''}>${o.label}</option>`).join('')}</select></label>`;}
 function garments(group){
  const current=product(group),selected=current.family;
- return `<fieldset class="ou-fieldset"><legend>${group==='top'?'Elegí tu remera':'Elegí la prenda de abajo'}</legend><div class="ou-models">${Object.entries(PRENDAS).filter(([,p])=>p.group===group).map(([family])=>`<button type="button" class="ou-model ${selected===family?'is-selected':''}" data-family="${family}" data-group="${group}" aria-pressed="${selected===family}"><span>${NOMBRES[family]}<small>${products.filter(p=>p.family===family).length} colores</small></span></button>`).join('')}</div><div class="ou-color-title">Color <strong>${esc(current.color)}</strong></div><div class="ou-color-options" role="group" aria-label="Colores de ${FAMILIAS[selected].nombre}">${products.filter(p=>p.family===selected).map(p=>`<button type="button" class="ou-color-option ${p.id===current.id?'is-selected':''}" data-product="${p.id}" data-group="${group}" aria-pressed="${p.id===current.id}"><i class="ou-swatch" style="--swatch:${PALETA[group][p.color]||'#aaa'}" aria-hidden="true"></i>${esc(p.color)}</button>`).join('')}</div></fieldset>`;
+ return `<div class="ou-select-grid"><label class="ou-select-field" for="outfit-family"><span>${group==='top'?'Remera':'Prenda'}</span><select id="outfit-family" data-family-select="true" data-group="${group}">${Object.entries(PRENDAS).filter(([,p])=>p.group===group).map(([family])=>`<option value="${family}" ${selected===family?'selected':''}>${NOMBRES[family]}</option>`).join('')}</select></label><label class="ou-select-field" for="outfit-color"><span>Color</span><select id="outfit-color" data-product-select="true" data-group="${group}">${products.filter(p=>p.family===selected).map(p=>`<option value="${p.id}" ${p.id===current.id?'selected':''}>${esc(p.color)}</option>`).join('')}</select></label></div>`;
 }
-function clothesPanel(){return `<div class="ou-panel-heading"><div class="ou-editor-heading"><div><span class="ou-eyebrow">A tu manera</span><h2>Armá tu look.</h2></div><button type="button" class="ou-link ou-open-library" data-all-products>Ver todo ↗</button></div><p>Combiná tus favoritos.</p></div><div class="ou-editor-tabs" role="tablist" aria-label="Qué querés cambiar">${[['top','Remeras'],['bottom','Joggers y bermudas'],['extras','Zapatillas y gorra']].map(([key,label])=>`<button type="button" role="tab" id="outfitTab-${key}" aria-controls="outfitControls" aria-selected="${editorTab===key}" data-editor-tab="${key}">${label}</button>`).join('')}</div><div id="outfitControls" role="tabpanel" aria-labelledby="outfitTab-${editorTab}">${editorTab==='extras'?accessories('shoes','Zapatillas')+accessories('cap','Gorra')+'<div class="ou-watch-note"><span aria-hidden="true">◷</span> Reloj metálico incluido</div>':garments(editorTab)}</div>`;}
+function clothesPanel(){return `<div class="ou-panel-heading"><h2>Elegí tu combinación</h2><button type="button" class="ou-link ou-open-library" data-all-products>Ver todas las prendas</button></div><div class="ou-editor-tabs" role="tablist" aria-label="Qué querés cambiar">${[['top','Remeras'],['bottom','Joggers y bermudas'],['extras','Zapatillas y gorra']].map(([key,label])=>`<button type="button" role="tab" id="outfitTab-${key}" aria-controls="outfitControls" aria-selected="${editorTab===key}" data-editor-tab="${key}">${label}</button>`).join('')}</div><div id="outfitControls" role="tabpanel" aria-labelledby="outfitTab-${editorTab}">${editorTab==='extras'?'<div class="ou-select-grid">'+accessories('shoes','Zapatillas')+accessories('cap','Gorra')+'</div>':garments(editorTab)}</div>`;}
 function summary(){
   return `<div class="ou-summary-intro"><h2>Un paso más.</h2><p>Calculá el talle de tus prendas y seguí en la tienda.</p></div><aside class="ou-shipping-note"><strong>Tu look completo, con ENVÍO GRATIS.</strong><p>Armalo en la tienda sumando estas dos prendas.</p></aside>${['top','bottom'].map(group=>{const p=product(group);return `<article class="ou-product-card"><img src="${p.image}" alt="Referencia del catálogo: ${esc(p.name)}"><div><span class="ou-eyebrow">Prenda TTi · ${esc(p.color)}</span><h3>${FAMILIAS[p.family].nombre}</h3><p>Color: <strong>${esc(p.color)}</strong></p></div><div class="ou-product-actions"><button type="button" class="ou-primary" data-calculate="${group}">Calculá tu talle</button><a class="ou-secondary" href="${p.url}" target="_blank" rel="noopener noreferrer">Ver en la tienda ↗</a></div></article>`;}).join('')}<button type="button" class="ou-link" data-step="2">Seguir combinando</button><p class="ou-fineprint">Accesorios para visualizar el look.</p>`;
 }
 function render(){
+  root.dataset.outfitStep=String(state.step);
   const labels=['','Combiná','Talle y compra'];
   root.querySelectorAll('.ou-steps [data-step]').forEach(b=>{b.hidden=Number(b.dataset.step)===1;b.textContent=labels[Number(b.dataset.step)-1];const active=Number(b.dataset.step)===state.step;b.classList.toggle('is-current',active);if(active)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current');});
   panel.innerHTML=state.step===3?summary():clothesPanel();
@@ -37,7 +37,6 @@ function update(){
   const top=product('top'),bottom=product('bottom');
   root.querySelector('#outfitLookTitulo').textContent=NOMBRES[top.family]+' + '+NOMBRES[bottom.family];
   root.querySelector('#outfitLookColores').textContent=top.color+' / '+bottom.color;
-  for(const [key,p]of [['Top',top],['Bottom',bottom]]){const img=root.querySelector('#outfitMini'+key);img.src=p.image;img.alt=p.name;}
   status.textContent='Actualizando tu look…';view.actualizar({...state},top,bottom);save();
 }
 function step(value){
@@ -57,6 +56,18 @@ function returnToLook(){
 }
 document.addEventListener('click',e=>{if(returnFromCalculator&&e.target.closest('[data-fixed-outfit-return]')){e.preventDefault();e.stopPropagation();returnToLook();}},true);
 document.getElementById('outfitVolverCalculadora').onclick=returnToLook;
+root.addEventListener('change',e=>{
+ const select=e.target.closest('select');if(!select)return;
+ const id=select.id,group=select.dataset.group;
+ let changed=false;
+ if(select.dataset.familySelect){
+  const current=product(group),family=select.value;
+  const p=products.find(p=>p.family===family&&p.color===current.color)||products.find(p=>p.id===PRENDAS[family]?.id);
+  if(p)changed=elegirPrenda(state,group,p.id,products);
+ }else if(select.dataset.productSelect)changed=elegirPrenda(state,group,select.value,products);
+ else if(select.dataset.accessorySelect)changed=elegirAccesorio(state,select.dataset.accessorySelect,select.value);
+ if(changed){render();update();document.getElementById(id)?.focus({preventScroll:true});}
+});
 root.addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;
   if(b.dataset.editorTab){editorTab=b.dataset.editorTab;render();root.querySelector('.ou-editor').scrollTop=0;root.querySelector(`[data-editor-tab="${editorTab}"]`).focus({preventScroll:true});return;}
@@ -70,12 +81,6 @@ root.addEventListener('click',e=>{
 root.querySelector('#outfitPrev').onclick=()=>step(state.step-1);root.querySelector('#outfitNext').onclick=()=>step(state.step+1);
 root.querySelector('#outfitInicio').onclick=()=>{root.style.display='none';location.hash='';TTI.nav.mostrarBienvenida();};
 root.querySelector('#outfitReiniciar').onclick=()=>{state=seleccionInicial();editorTab='top';render();update();window.scrollTo(0,0);};
-const references=document.getElementById('outfitReferencias');
-root.querySelector('#outfitFotos span').textContent='Fotos del producto';
-root.querySelector('#outfitFotos').onclick=()=>{
-  references.querySelector('#outfitRefContent').innerHTML=['top','bottom'].map(group=>{const p=product(group);return `<article><h3>${FAMILIAS[p.family].nombre} · ${esc(p.color)}</h3><img src="${p.image}" alt="Referencia del catálogo: ${esc(p.name)}"><p>${NOTAS[p.family]}</p><a href="${p.url}" target="_blank" rel="noopener noreferrer">Ver ficha original ↗</a></article>`;}).join('');references.showModal();
-};
-references.querySelector('button').onclick=()=>references.close();references.addEventListener('click',e=>{if(e.target===references)references.close();});
 window.abrirOutfit=show;
 try{
   const availabilityResponse=await fetch('data/outfit-unico-disponible.json',{cache:'no-cache'});
