@@ -23,6 +23,27 @@
 }
 
 /* --- LOGO SUPERIOR --- */
+#welcomeScreen .welcome-back-home {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid #ffffff40;
+  border-radius: 10px;
+  color: #fff;
+  background: #ffffff08;
+  font: 500 14px/1.4 'Montserrat', sans-serif;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+#welcomeScreen .welcome-back-home:hover { background: #ffffff18; }
+#welcomeScreen .welcome-back-home:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+@media(max-height:700px) {
+  #welcomeScreen { height: auto; min-height: 100svh; }
+  #welcomeScreen .welcome-card { height: auto; }
+}
+
 .welcome-logo {
   font-family: 'Montserrat', sans-serif;
   font-weight: 500;
