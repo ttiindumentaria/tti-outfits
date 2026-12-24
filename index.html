@@ -1,5 +1,5 @@
-﻿<!DOCTYPE html>
-<html lang="es">
+<!DOCTYPE html>
+<html lang="es" data-ambiente="navidad">
 <head>
 <meta charset="UTF-8">
 <title>TTi Uno · Encontrá tu talle TTi</title>
@@ -20,6 +20,11 @@
 <link rel="stylesheet" href="css/redesign.css">
 <link rel="stylesheet" href="css/tienda.css?v=5">
 <link rel="stylesheet" href="css/fiestas.css?v=15">
+<link rel="stylesheet" href="css/outfit.css?v=modelos-2">
+<link rel="stylesheet" href="css/outfit-variantes.css?v=3">
+<link rel="stylesheet" href="css/outfit-simple.css?v=6">
+<link rel="stylesheet" href="css/ambiente.css?v=2">
+<script type="module" src="js/ambiente.js?v=1"></script>
 </head>
 <body class="is-loading">
 
@@ -52,6 +57,10 @@
             <span class="cta-main">Bermudas</span>
             <span class="cta-sub">Corte chino</span>
           </button>
+        </div>
+
+        <div class="welcome-outfit">
+          <button type="button" id="outfitEntrar" class="outfit-entry" onclick="abrirOutfit()" disabled>Cargando Armá tu outfit…</button>
         </div>
 
         <div class="welcome-footer">
@@ -475,6 +484,39 @@
       </div>
     </div>
 
+
+    <!-- Demo local de Armá tu outfit. Conserva las calculadoras existentes. -->
+    <section id="outfitScreen" class="outfit-shell" style="display:none" aria-label="Armá tu outfit">
+      <header class="ou-header">
+        <button type="button" id="outfitInicio" class="ou-back">← Inicio</button>
+        <div class="ou-brand">TTi Uno<span>ARMÁ TU OUTFIT</span></div>
+        <button type="button" id="outfitReiniciar" class="ou-link">Reiniciar</button>
+      </header>
+      <nav class="ou-steps" aria-label="Pasos para armar tu outfit">
+        <button type="button" class="ou-step" data-step="1">1. Armá tu avatar</button>
+        <button type="button" class="ou-step" data-step="2">2. Vestilo</button>
+        <button type="button" class="ou-step" data-step="3">3. Tu outfit</button>
+      </nav>
+      <div class="ou-layout">
+        <aside class="ou-preview" aria-label="Vista previa del outfit">
+          <div class="ou-preview-head"><span>Tu combinación</span><span class="ou-view-label">Frente</span></div>
+          <div id="outfitCanvas" class="ou-canvas"></div>
+          <div class="ou-preview-bottom">
+            <div><p id="outfitLookTitulo" class="ou-look-title"></p><p id="outfitLookColores" class="ou-look-colors"></p></div>
+            <button type="button" id="outfitFotos" class="ou-reference-button"><img id="outfitMiniTop" alt=""><img id="outfitMiniBottom" alt=""><span>Ver prendas reales</span></button>
+            <p class="ou-provisional">Imagen orientativa · Modelo de 1,70 m.</p>
+          </div>
+        </aside>
+        <div class="ou-editor">
+          <div id="outfitPanel" class="ou-panel"></div>
+          <div class="ou-bottom-actions"><button id="outfitPrev" class="ou-secondary" type="button">Anterior</button><button id="outfitNext" class="ou-primary" type="button">Seguí · Vestilo</button></div>
+          <p id="outfitGuardado" class="ou-footer">Tu look se guarda solo en este dispositivo. Sin registro ni fotos tuyas. Catálogo consultado el 17/12/2026; verificá disponibilidad en la ficha.</p>
+          <span id="outfitEstado" class="ou-live-status" role="status" aria-live="polite"></span>
+        </div>
+      </div>
+    </section>
+    <button id="outfitVolverCalculadora" type="button" class="ou-primary ou-calc-return" hidden>← Volver a mi outfit</button>
+    <dialog id="outfitReferencias" class="ou-reference-dialog" aria-label="Fotos reales de las prendas elegidas"><button type="button" aria-label="Cerrar fotos de referencia">×</button><div id="outfitRefContent"></div></dialog>
     <!-- Modal para la imagen de guía de talles -->
     <div id="imageModal" class="image-modal" style="display:none;">
       <span class="image-modal-close">&times;</span>
@@ -494,7 +536,7 @@
   <script src="js/calcular-talles.js?v=tienda-1"></script>
   <script src="js/app.js"></script>
   <script src="js/promos.js?v=tienda-2"></script>
-  <script src="js/fiestas.js?v=14"></script>
+  <script src="js/fiestas.js?v=15"></script>
 
     <script>
       // Lógica del Modal de Imagen
@@ -573,5 +615,6 @@
         }
       }, 1800);
     </script>
-  </body>
+<script type="module" src="js/outfit-unico-app.js?v=8"></script>
+</body>
 </html>

@@ -1,0 +1,45 @@
+/* Seasonal scenery stays in the background; model photographs stay untouched. */
+:root {
+ --ambiente-base:#f4f3eb;
+ --ambiente-oscuro:#101b16;
+ --ambiente-dibujo:none;
+ --ambiente-luz:radial-gradient(ellipse at 0 0,#718f6c24,transparent 55%),radial-gradient(ellipse at 100% 100%,#ccab5c24,transparent 55%);
+}
+:root[data-ambiente=navidad] {
+ --ambiente-dibujo:url('../img/navidad-pino-real.png');
+ --ambiente-brillo:radial-gradient(circle 2px at 7% 25%,#e2ba65b0,transparent 5px),radial-gradient(circle 3px at 94% 45%,#d4a74980,transparent 7px),radial-gradient(circle 2px at 13% 84%,#e2ba6590,transparent 6px),radial-gradient(circle 3px at 88% 92%,#e2ba6570,transparent 8px);
+}
+:root[data-ambiente=verano] { --ambiente-base:#f5f3e8; --ambiente-oscuro:#102a2a; --ambiente-dibujo:url('../icons/ambiente-verano.svg'); --ambiente-luz:radial-gradient(ellipse at 95% 8%,#efd69545,transparent 50%),radial-gradient(ellipse at 0 90%,#8ec6bd35,transparent 65%); }
+:root[data-ambiente=otono] { --ambiente-base:#f5f0e8; --ambiente-oscuro:#261e19; --ambiente-dibujo:url('../icons/ambiente-otono.svg'); --ambiente-luz:radial-gradient(ellipse at 0 0,#c8824820,transparent 55%),radial-gradient(ellipse at 100% 100%,#d4b17530,transparent 65%); }
+:root[data-ambiente=invierno] { --ambiente-base:#edf2f3; --ambiente-oscuro:#14232a; --ambiente-dibujo:url('../icons/ambiente-invierno.svg'); --ambiente-luz:radial-gradient(ellipse at 0 0,#8eaec92b,transparent 55%),radial-gradient(ellipse at 100% 100%,#b0cbdc35,transparent 65%); }
+:root[data-ambiente=primavera] { --ambiente-base:#f3f4eb; --ambiente-oscuro:#17261d; --ambiente-dibujo:url('../icons/ambiente-primavera.svg'); --ambiente-luz:radial-gradient(ellipse at 0 0,#b4cba634,transparent 55%),radial-gradient(ellipse at 100% 100%,#e1b7c32a,transparent 65%); }
+html[data-ambiente] body,
+html[data-ambiente] [id$=Screen],
+html[data-ambiente] .ou-library-dialog,
+html[data-ambiente] .promos-dialog {
+ background-color:var(--ambiente-base);
+ background-image:var(--ambiente-brillo,linear-gradient(transparent,transparent)),var(--ambiente-luz);
+ background-attachment:fixed;
+}
+html[data-ambiente] [id$=Screen] { position:relative; isolation:isolate; }
+html[data-ambiente] [id$=Screen]::before,
+html[data-ambiente] [id$=Screen]::after {
+ content:''; position:fixed; pointer-events:none; z-index:-1;
+ width:clamp(160px,25vw,340px); height:clamp(180px,30vw,370px);
+ background:var(--ambiente-dibujo) top left / contain no-repeat;
+ opacity:.24; filter:none; margin:0;
+}
+html[data-ambiente] [id$=Screen]::before { top:-24px; left:-35px; right:auto; transform:rotate(-8deg); }
+html[data-ambiente] [id$=Screen]::after { bottom:-40px; right:-45px; top:auto; left:auto; transform:rotate(174deg); opacity:.16; }
+html[data-ambiente] .welcome { background-color:var(--ambiente-oscuro); }
+html[data-ambiente] .welcome::before { opacity:.42!important; }
+html[data-ambiente] .welcome::after { opacity:.28!important; }
+/* Remove older decorations on controls and headers: scenery belongs only to the background. */
+html[data-ambiente] .fiestas-tira,html[data-ambiente] .fiestas-fuegos,
+html[data-ambiente] .fiestas-detalle,html[data-ambiente] .talle-header-premium::after,
+html[data-ambiente] .welcome-actions::before { display:none; }
+html[data-ambiente]:not([data-ambiente=navidad]) .fiestas-mensajes { visibility:hidden; }
+@media(max-width:799px) {
+ html[data-ambiente] [id$=Screen]::before { left:-55px; top:-32px; }
+ html[data-ambiente] [id$=Screen]::after { right:-60px; bottom:-35px; }
+}

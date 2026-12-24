@@ -19,7 +19,7 @@
   var grupoLuces = 0;
 
   function disponible() {
-    return !pausado && !document.hidden && portada.style.display !== 'none';
+    return document.documentElement.dataset.ambiente === 'navidad' && !pausado && !document.hidden && portada.style.display !== 'none';
   }
   function detener() {
     clearTimeout(espera);
@@ -130,7 +130,7 @@
   document.fonts.ready.then(dibujarLuces);
   dibujarLuces();
   }
-  Array.prototype.forEach.call(document.querySelectorAll('.welcome-actions, .result-premium-actions'), decorarBotones);
+  if(!document.documentElement.dataset.ambiente)Array.prototype.forEach.call(document.querySelectorAll('.welcome-actions, .result-premium-actions'), decorarBotones);
   // Destellos continuos y suaves, detrás del contenido y sin sonido.
   var pantallas = document.querySelectorAll('.welcome, .talle-screen');
   Array.prototype.forEach.call(pantallas, function(pantalla) {
@@ -146,6 +146,7 @@
   var zonaDestello = 0;
   function lanzarDestello() {
     clearTimeout(proximoDestello);
+    if(document.documentElement.dataset.ambiente)return;
     if (!document.hidden) {
       Array.prototype.some.call(pantallas, function(pantalla) {
         if (getComputedStyle(pantalla).display === 'none') return false;

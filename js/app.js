@@ -55,7 +55,8 @@ TTI.nav.pantallas = {
   talleRemera: 'talleRemeraScreen',
   talleOversize: 'talleOversizeScreen',
   talleJogger: 'talleJoggerScreen',
-  talleBermuda: 'talleBermudaScreen'
+  talleBermuda: 'talleBermudaScreen',
+  outfit: 'outfitScreen'
 };
 
 TTI.nav.ocultarTodas = function() {
@@ -71,6 +72,8 @@ TTI.nav.ocultarTodas = function() {
   if (oversize) oversize.style.display = 'none';
   if (jogger) jogger.style.display = 'none';
   if (bermuda) bermuda.style.display = 'none';
+  var outfit = document.getElementById(p.outfit);
+  if (outfit) outfit.style.display = 'none';
 };
 
 TTI.nav.mostrarBienvenida = function() {

@@ -1,0 +1,194 @@
+{
+  "model": {
+    "id": "base170",
+    "name": "Tu modelo",
+    "height": 170,
+    "hair": "Corto clásico",
+    "hairColor": "Negro",
+    "beard": "Corta",
+    "body": "Media",
+    "image": "img/outfit/modelo-unico/base.png",
+    "watch": "Reloj de acero con malla metálica"
+  },
+  "total": 35,
+  "ready": 35,
+  "pendingCount": 0,
+  "pending": [],
+  "assets": [
+    {
+      "key": "302825562",
+      "label": "BERMUDA CORTE CHINO BEIGE",
+      "file": "img/outfit/modelo-unico/prendas/302825562.png"
+    },
+    {
+      "key": "382914406",
+      "label": "BERMUDA CORTE CHINO NEGRA",
+      "file": "img/outfit/modelo-unico/prendas/382914406.png"
+    },
+    {
+      "key": "382914710",
+      "label": "BERMUDA CORTE CHINO VERDE",
+      "file": "img/outfit/modelo-unico/prendas/382914710.png"
+    },
+    {
+      "key": "296617829",
+      "label": "JOGGER CARGO GABARDINA BEIGE CLARO",
+      "file": "img/outfit/modelos/m01/bottoms/296617829.png"
+    },
+    {
+      "key": "296620304",
+      "label": "JOGGER CARGO GABARDINA GRIS",
+      "file": "img/outfit/modelos/m01/bottoms/296620304.png"
+    },
+    {
+      "key": "296617928",
+      "label": "JOGGER CARGO GABARDINA NEGRO",
+      "file": "img/outfit/modelos/m01/bottoms/296617928.png"
+    },
+    {
+      "key": "296619391",
+      "label": "JOGGER CARGO GABARDINA VERDE",
+      "file": "img/outfit/modelos/m01/bottoms/296619391.png"
+    },
+    {
+      "key": "296608065",
+      "label": "REMERA CLASICA ARENA",
+      "file": "img/outfit/modelo-unico/prendas/296608065.png"
+    },
+    {
+      "key": "296610454",
+      "label": "REMERA CLASICA AZUL",
+      "file": "img/outfit/modelo-unico/prendas/296610454.png"
+    },
+    {
+      "key": "296605087",
+      "label": "REMERA CLASICA BLANCA",
+      "file": "img/outfit/modelo-unico/prendas/296605087.png"
+    },
+    {
+      "key": "296611887",
+      "label": "REMERA CLASICA BORRAVINO",
+      "file": "img/outfit/modelo-unico/prendas/296611887.png"
+    },
+    {
+      "key": "296607363",
+      "label": "REMERA CLASICA GRIS MELANGE",
+      "file": "img/outfit/modelo-unico/prendas/296607363.png"
+    },
+    {
+      "key": "296609329",
+      "label": "REMERA CLASICA GRIS TOPO",
+      "file": "img/outfit/modelo-unico/prendas/296609329.png"
+    },
+    {
+      "key": "365087853",
+      "label": "REMERA CLASICA MANTECA",
+      "file": "img/outfit/modelo-unico/prendas/365087853.png"
+    },
+    {
+      "key": "296604930",
+      "label": "REMERA CLASICA NEGRA",
+      "file": "img/outfit/modelo-unico/prendas/296604930.png"
+    },
+    {
+      "key": "296610925",
+      "label": "REMERA CLASICA VERDE",
+      "file": "img/outfit/modelo-unico/prendas/296610925.png"
+    },
+    {
+      "key": "345238008",
+      "label": "REMERA CLASICA BLANCA - MANGA LARGA",
+      "file": "img/outfit/modelo-unico/prendas/345238008.png"
+    },
+    {
+      "key": "345238277",
+      "label": "REMERA CLASICA GRIS TOPO - MANGA LARGA",
+      "file": "img/outfit/modelo-unico/prendas/345238277.png"
+    },
+    {
+      "key": "345236366",
+      "label": "REMERA CLASICA NEGRA - MANGA LARGA",
+      "file": "img/outfit/modelo-unico/prendas/345236366.png"
+    },
+    {
+      "key": "295682745",
+      "label": "JOGGER LISO BEIGE",
+      "file": "img/outfit/modelos/m01/bottoms/295682745.png"
+    },
+    {
+      "key": "365088457",
+      "label": "JOGGER LISO GRIS",
+      "file": "img/outfit/modelos/m01/bottoms/365088457.png"
+    },
+    {
+      "key": "295683217",
+      "label": "JOGGER LISO NEGRO",
+      "file": "img/outfit/modelos/m01/bottoms/295683217.png"
+    },
+    {
+      "key": "295683784",
+      "label": "JOGGER LISO VERDE",
+      "file": "img/outfit/modelos/m01/bottoms/295683784.png"
+    },
+    {
+      "key": "371179114",
+      "label": "REMERA OVERSIZE ARENA",
+      "file": "img/outfit/modelo-unico/prendas/371179114.png"
+    },
+    {
+      "key": "371178209",
+      "label": "REMERA OVERSIZE GRIS PLOMO",
+      "file": "img/outfit/modelo-unico/prendas/371178209.png"
+    },
+    {
+      "key": "371176991",
+      "label": "REMERA OVERSIZE MANTECA",
+      "file": "img/outfit/modelo-unico/prendas/371176991.png"
+    },
+    {
+      "key": "371178844",
+      "label": "REMERA OVERSIZE NEGRA",
+      "file": "img/outfit/modelo-unico/prendas/371178844.png"
+    },
+    {
+      "key": "cap-blanca",
+      "label": "Blanca",
+      "file": "img/outfit/modelo-unico/accesorios/cap-blanca.png"
+    },
+    {
+      "key": "cap-oliva",
+      "label": "Oliva",
+      "file": "img/outfit/modelo-unico/accesorios/cap-oliva.png"
+    },
+    {
+      "key": "cap-negra",
+      "label": "Negra",
+      "file": "img/outfit/modelo-unico/accesorios/cap-negra.png"
+    },
+    {
+      "key": "shoes-blancas",
+      "label": "Blancas",
+      "file": "img/outfit/modelo-unico/accesorios/shoes-blancas.png"
+    },
+    {
+      "key": "shoes-negras",
+      "label": "Negras",
+      "file": "img/outfit/modelo-unico/accesorios/shoes-negras.png"
+    },
+    {
+      "key": "shoes-marrones",
+      "label": "Marrones",
+      "file": "img/outfit/modelo-unico/accesorios/shoes-marrones.png"
+    },
+    {
+      "key": "shoes-gris claro",
+      "label": "Gris claro",
+      "file": "img/outfit/modelo-unico/accesorios/shoes-gris-claro.png"
+    },
+    {
+      "key": "shoes-celestes",
+      "label": "Celestes",
+      "file": "img/outfit/modelo-unico/accesorios/shoes-celestes.png"
+    }
+  ]
+}

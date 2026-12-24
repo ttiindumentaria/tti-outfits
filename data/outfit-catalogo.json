@@ -1,0 +1,561 @@
+{
+  "verifiedAt": "2026-12-17",
+  "source": "Tiendanube API + fichas públicas, sin consultar stock",
+  "products": [
+    {
+      "id": "302825562",
+      "name": "BERMUDA CORTE CHINO BEIGE",
+      "color": "Beige",
+      "family": "bermuda",
+      "url": "https://www.tetelestai.com.ar/productos/bermuda-corte-chino-beige-0g93v",
+      "verified": "Tiendanube API 2026-12-17",
+      "image": "img/outfit/producto-302825562.webp",
+      "pageVerified": true,
+      "imageSource": "https://acdn-us.mitiendanube.com/stores/006/389/507/products/retrato-de-moda-casual-en-estudio-25d36cbc5e4500425a17954426099776-640-0.webp",
+      "references": [
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/retrato-de-moda-casual-en-estudio-25d36cbc5e4500425a17954426099776-640-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/retrato-de-moda-casual-en-estudio-25d36cbc5e4500425a17954426099776-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/1n-5b5662fb4824f3de7217954490921698-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/hombre-casual-en-estudio-blanco-492db78998156b32fa17954492529903-480-0.webp"
+      ]
+    },
+    {
+      "id": "382914406",
+      "name": "BERMUDA CORTE CHINO NEGRA",
+      "color": "Negra",
+      "family": "bermuda",
+      "url": "https://www.tetelestai.com.ar/productos/bermuda-corte-chino-negra-1n745",
+      "verified": "Tiendanube API 2026-12-17",
+      "image": "img/outfit/producto-382914406.webp",
+      "pageVerified": true,
+      "imageSource": "https://acdn-us.mitiendanube.com/stores/006/389/507/products/1n-5b5662fb4824f3de7217954490921698-640-0.webp",
+      "references": [
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/1n-5b5662fb4824f3de7217954490921698-640-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/1n-5b5662fb4824f3de7217954490921698-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/retrato-de-moda-casual-en-estudio-25d36cbc5e4500425a17954426099776-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/hombre-casual-en-estudio-blanco-492db78998156b32fa17954492529903-480-0.webp"
+      ]
+    },
+    {
+      "id": "382914710",
+      "name": "BERMUDA CORTE CHINO VERDE",
+      "color": "Verde",
+      "family": "bermuda",
+      "url": "https://www.tetelestai.com.ar/productos/bermuda-corte-chino-verde-n5vuy",
+      "verified": "Tiendanube API 2026-12-17",
+      "image": "img/outfit/producto-382914710.webp",
+      "pageVerified": true,
+      "imageSource": "https://acdn-us.mitiendanube.com/stores/006/389/507/products/hombre-casual-en-estudio-blanco-492db78998156b32fa17954492529903-640-0.webp",
+      "references": [
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/hombre-casual-en-estudio-blanco-492db78998156b32fa17954492529903-640-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/hombre-casual-en-estudio-blanco-492db78998156b32fa17954492529903-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/retrato-de-moda-casual-en-estudio-25d36cbc5e4500425a17954426099776-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/1n-5b5662fb4824f3de7217954490921698-480-0.webp"
+      ]
+    },
+    {
+      "id": "296617829",
+      "name": "JOGGER CARGO GABARDINA BEIGE CLARO",
+      "color": "Beige claro",
+      "family": "cargo",
+      "url": "https://www.tetelestai.com.ar/productos/jogger-cargo-gabardina-beige-claro",
+      "verified": "Tiendanube API 2026-12-17",
+      "image": "img/outfit/producto-296617829.webp",
+      "pageVerified": true,
+      "imageSource": "https://acdn-us.mitiendanube.com/stores/006/389/507/products/6-d268eb149962527d3617906133734932-640-0.webp",
+      "references": [
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/6-d268eb149962527d3617906133734932-640-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/6-d268eb149962527d3617906133734932-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_f8ixwlf8ixwlf8ix-ezremove-03ba078ad02a29f30817838060795198-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_swkdsiswkdsiswkd-ezremove-5931f75e365667859a17838061723936-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_1fbt661fbt661fbt-ezremove-cfddb6cda8b112886817838062857397-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/3-d36255c064b8cf35c417906129622891-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-bfd99c55074b63d6ef17906132357831-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_q7d39zq7d39zq7d3-ezremove-19df06068ba449533a17847637545436-480-0.webp"
+      ]
+    },
+    {
+      "id": "296620304",
+      "name": "JOGGER CARGO GABARDINA GRIS",
+      "color": "Gris",
+      "family": "cargo",
+      "url": "https://www.tetelestai.com.ar/productos/jogger-cargo-gabardina-gris",
+      "verified": "Tiendanube API 2026-12-17",
+      "image": "img/outfit/producto-296620304.webp",
+      "pageVerified": true,
+      "imageSource": "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_q7d39zq7d39zq7d3-ezremove-19df06068ba449533a17847637545436-640-0.webp",
+      "references": [
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_q7d39zq7d39zq7d3-ezremove-19df06068ba449533a17847637545436-640-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_q7d39zq7d39zq7d3-ezremove-19df06068ba449533a17847637545436-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_f8ixwlf8ixwlf8ix-ezremove-03ba078ad02a29f30817838060795198-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_swkdsiswkdsiswkd-ezremove-5931f75e365667859a17838061723936-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_1fbt661fbt661fbt-ezremove-cfddb6cda8b112886817838062857397-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/3-d36255c064b8cf35c417906129622891-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-bfd99c55074b63d6ef17906132357831-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/6-d268eb149962527d3617906133734932-480-0.webp"
+      ]
+    },
+    {
+      "id": "296617928",
+      "name": "JOGGER CARGO GABARDINA NEGRO",
+      "color": "Negro",
+      "family": "cargo",
+      "url": "https://www.tetelestai.com.ar/productos/jogger-cargo-gabardina-negro",
+      "verified": "Tiendanube API 2026-12-17",
+      "image": "img/outfit/producto-296617928.webp",
+      "pageVerified": true,
+      "imageSource": "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-bfd99c55074b63d6ef17906132357831-640-0.webp",
+      "references": [
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-bfd99c55074b63d6ef17906132357831-640-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-bfd99c55074b63d6ef17906132357831-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_f8ixwlf8ixwlf8ix-ezremove-03ba078ad02a29f30817838060795198-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_swkdsiswkdsiswkd-ezremove-5931f75e365667859a17838061723936-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_1fbt661fbt661fbt-ezremove-cfddb6cda8b112886817838062857397-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/3-d36255c064b8cf35c417906129622891-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_q7d39zq7d39zq7d3-ezremove-19df06068ba449533a17847637545436-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/6-d268eb149962527d3617906133734932-480-0.webp"
+      ]
+    },
+    {
+      "id": "296619391",
+      "name": "JOGGER CARGO GABARDINA VERDE",
+      "color": "Verde",
+      "family": "cargo",
+      "url": "https://www.tetelestai.com.ar/productos/jogger-cargo-gabardina-verde",
+      "verified": "Tiendanube API 2026-12-17",
+      "image": "img/outfit/producto-296619391.webp",
+      "pageVerified": true,
+      "imageSource": "https://acdn-us.mitiendanube.com/stores/006/389/507/products/3-d36255c064b8cf35c417906129622891-640-0.webp",
+      "references": [
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/3-d36255c064b8cf35c417906129622891-640-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/3-d36255c064b8cf35c417906129622891-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_f8ixwlf8ixwlf8ix-ezremove-03ba078ad02a29f30817838060795198-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_swkdsiswkdsiswkd-ezremove-5931f75e365667859a17838061723936-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_1fbt661fbt661fbt-ezremove-cfddb6cda8b112886817838062857397-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-bfd99c55074b63d6ef17906132357831-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_q7d39zq7d39zq7d3-ezremove-19df06068ba449533a17847637545436-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/6-d268eb149962527d3617906133734932-480-0.webp"
+      ]
+    },
+    {
+      "id": "296608065",
+      "name": "REMERA CLASICA ARENA",
+      "color": "Arena",
+      "family": "clasica",
+      "url": "https://www.tetelestai.com.ar/productos/remera-clasica-premium-arena-cuello-redondo-1fzc5",
+      "verified": "Tiendanube API 2026-12-17",
+      "image": "img/outfit/producto-296608065.webp",
+      "pageVerified": true,
+      "imageSource": "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-3a0f449c2971aa83be17906122432608-640-0.webp",
+      "references": [
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-3a0f449c2971aa83be17906122432608-640-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-3a0f449c2971aa83be17906122432608-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-fbf0c6207ed8b4c40817906119767668-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/1-ef20825543ca38b4dd17906125083422-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-d1eec3d33a3943434e17906114514141-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-f5d8665a64e68427b617906124154702-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-18c7539b43aadf73bd17906121022974-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/23-58258310032393d39a17906127510302-480-0.webp"
+      ]
+    },
+    {
+      "id": "296610454",
+      "name": "REMERA CLASICA AZUL",
+      "color": "Azul",
+      "family": "clasica",
+      "url": "https://www.tetelestai.com.ar/productos/remera-clasica-premium-azul-cuello-redondo-hqp1d",
+      "verified": "Tiendanube API 2026-12-17",
+      "image": "img/outfit/producto-296610454.webp",
+      "pageVerified": true,
+      "imageSource": "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-fbf0c6207ed8b4c40817906119767668-640-0.webp",
+      "references": [
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-fbf0c6207ed8b4c40817906119767668-640-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-fbf0c6207ed8b4c40817906119767668-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-3a0f449c2971aa83be17906122432608-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/1-ef20825543ca38b4dd17906125083422-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-d1eec3d33a3943434e17906114514141-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-f5d8665a64e68427b617906124154702-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-18c7539b43aadf73bd17906121022974-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/23-58258310032393d39a17906127510302-480-0.webp"
+      ]
+    },
+    {
+      "id": "296605087",
+      "name": "REMERA CLASICA BLANCA",
+      "color": "Blanca",
+      "family": "clasica",
+      "url": "https://www.tetelestai.com.ar/productos/remera-clasica-premium-blanca-cuello-redondo-rvnrc",
+      "verified": "Tiendanube API 2026-12-17",
+      "image": "img/outfit/producto-296605087.webp",
+      "pageVerified": true,
+      "imageSource": "https://acdn-us.mitiendanube.com/stores/006/389/507/products/1-ef20825543ca38b4dd17906125083422-640-0.webp",
+      "references": [
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/1-ef20825543ca38b4dd17906125083422-640-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/1-ef20825543ca38b4dd17906125083422-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-3a0f449c2971aa83be17906122432608-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-fbf0c6207ed8b4c40817906119767668-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-d1eec3d33a3943434e17906114514141-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-f5d8665a64e68427b617906124154702-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-18c7539b43aadf73bd17906121022974-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/23-58258310032393d39a17906127510302-480-0.webp"
+      ]
+    },
+    {
+      "id": "296611887",
+      "name": "REMERA CLASICA BORRAVINO",
+      "color": "Borravino",
+      "family": "clasica",
+      "url": "https://www.tetelestai.com.ar/productos/remera-clasica-premium-borravino-cuello-redondo-umyki",
+      "verified": "Tiendanube API 2026-12-17",
+      "image": "img/outfit/producto-296611887.webp",
+      "pageVerified": true,
+      "imageSource": "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-d1eec3d33a3943434e17906114514141-640-0.webp",
+      "references": [
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-d1eec3d33a3943434e17906114514141-640-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-d1eec3d33a3943434e17906114514141-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-3a0f449c2971aa83be17906122432608-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-fbf0c6207ed8b4c40817906119767668-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/1-ef20825543ca38b4dd17906125083422-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-f5d8665a64e68427b617906124154702-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-18c7539b43aadf73bd17906121022974-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/23-58258310032393d39a17906127510302-480-0.webp"
+      ]
+    },
+    {
+      "id": "296607363",
+      "name": "REMERA CLASICA GRIS MELANGE",
+      "color": "Gris melange",
+      "family": "clasica",
+      "url": "https://www.tetelestai.com.ar/productos/remera-clasica-premium-gris-melange-cuello-redondo-d72j0",
+      "verified": "Tiendanube API 2026-12-17",
+      "image": "img/outfit/producto-296607363.webp",
+      "pageVerified": true,
+      "imageSource": "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-f5d8665a64e68427b617906124154702-640-0.webp",
+      "references": [
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-f5d8665a64e68427b617906124154702-640-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-f5d8665a64e68427b617906124154702-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-3a0f449c2971aa83be17906122432608-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-fbf0c6207ed8b4c40817906119767668-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/1-ef20825543ca38b4dd17906125083422-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-d1eec3d33a3943434e17906114514141-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-18c7539b43aadf73bd17906121022974-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/23-58258310032393d39a17906127510302-480-0.webp"
+      ]
+    },
+    {
+      "id": "296609329",
+      "name": "REMERA CLASICA GRIS TOPO",
+      "color": "Gris topo",
+      "family": "clasica",
+      "url": "https://www.tetelestai.com.ar/productos/remera-clasica-premium-gris-topo-cuello-redondo-53c88",
+      "verified": "Tiendanube API 2026-12-17",
+      "image": "img/outfit/producto-296609329.webp",
+      "pageVerified": true,
+      "imageSource": "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-18c7539b43aadf73bd17906121022974-640-0.webp",
+      "references": [
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-18c7539b43aadf73bd17906121022974-640-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-18c7539b43aadf73bd17906121022974-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-3a0f449c2971aa83be17906122432608-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-fbf0c6207ed8b4c40817906119767668-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/1-ef20825543ca38b4dd17906125083422-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-d1eec3d33a3943434e17906114514141-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/23-58258310032393d39a17906127510302-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-f5d8665a64e68427b617906124154702-480-0.webp"
+      ]
+    },
+    {
+      "id": "365087853",
+      "name": "REMERA CLASICA MANTECA",
+      "color": "Manteca",
+      "family": "clasica",
+      "url": "https://www.tetelestai.com.ar/productos/remera-clasica-manteca-1kh6s",
+      "verified": "Tiendanube API 2026-12-17",
+      "image": "img/outfit/producto-365087853.webp",
+      "pageVerified": true,
+      "imageSource": "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_1dolbi1dolbi1dol-facb49b7ad9401e57117883923173526-640-0.webp",
+      "references": [
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_1dolbi1dolbi1dol-facb49b7ad9401e57117883923173526-640-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_1dolbi1dolbi1dol-facb49b7ad9401e57117883923173526-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-3a0f449c2971aa83be17906122432608-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-fbf0c6207ed8b4c40817906119767668-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/1-ef20825543ca38b4dd17906125083422-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-f5d8665a64e68427b617906124154702-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-18c7539b43aadf73bd17906121022974-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/23-58258310032393d39a17906127510302-480-0.webp"
+      ]
+    },
+    {
+      "id": "296604930",
+      "name": "REMERA CLASICA NEGRA",
+      "color": "Negra",
+      "family": "clasica",
+      "url": "https://www.tetelestai.com.ar/productos/remera-clasica-premium-negra-cuello-redondo-chg8l",
+      "verified": "Tiendanube API 2026-12-17",
+      "image": "img/outfit/producto-296604930.webp",
+      "pageVerified": true,
+      "imageSource": "https://acdn-us.mitiendanube.com/stores/006/389/507/products/23-58258310032393d39a17906127510302-640-0.webp",
+      "references": [
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/23-58258310032393d39a17906127510302-640-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/23-58258310032393d39a17906127510302-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-3a0f449c2971aa83be17906122432608-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-fbf0c6207ed8b4c40817906119767668-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/1-ef20825543ca38b4dd17906125083422-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-d1eec3d33a3943434e17906114514141-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-f5d8665a64e68427b617906124154702-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-18c7539b43aadf73bd17906121022974-480-0.webp"
+      ]
+    },
+    {
+      "id": "296610925",
+      "name": "REMERA CLASICA VERDE",
+      "color": "Verde",
+      "family": "clasica",
+      "url": "https://www.tetelestai.com.ar/productos/remera-clasica-premium-verde-cuello-redondo-7mnpn",
+      "verified": "Tiendanube API 2026-12-17",
+      "image": "img/outfit/producto-296610925.webp",
+      "pageVerified": true,
+      "imageSource": "https://acdn-us.mitiendanube.com/stores/006/389/507/products/11-1a7d8bf363f56ba73e17906117824590-640-0.webp",
+      "references": [
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/11-1a7d8bf363f56ba73e17906117824590-640-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/11-1a7d8bf363f56ba73e17906117824590-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-3a0f449c2971aa83be17906122432608-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-fbf0c6207ed8b4c40817906119767668-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/1-ef20825543ca38b4dd17906125083422-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-d1eec3d33a3943434e17906114514141-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-f5d8665a64e68427b617906124154702-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-18c7539b43aadf73bd17906121022974-480-0.webp"
+      ]
+    },
+    {
+      "id": "345238008",
+      "name": "REMERA CLASICA BLANCA - MANGA LARGA",
+      "color": "Blanca",
+      "family": "larga",
+      "url": "https://www.tetelestai.com.ar/productos/remera-clasica-premium-blanca-manga-larga-1772g",
+      "verified": "Tiendanube API 2026-12-17",
+      "image": "img/outfit/producto-345238008.webp",
+      "pageVerified": true,
+      "imageSource": "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_oxz8rsoxz8rsoxz8-ezremove-36ac73dbc150833e9717844728605959-640-0.webp",
+      "references": [
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_oxz8rsoxz8rsoxz8-ezremove-36ac73dbc150833e9717844728605959-640-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_oxz8rsoxz8rsoxz8-ezremove-36ac73dbc150833e9717844728605959-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_f8ixwlf8ixwlf8ix-ezremove-03ba078ad02a29f30817838060795198-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_swkdsiswkdsiswkd-ezremove-5931f75e365667859a17838061723936-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_1fbt661fbt661fbt-ezremove-cfddb6cda8b112886817838062857397-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/3-d36255c064b8cf35c417906129622891-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-bfd99c55074b63d6ef17906132357831-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_q7d39zq7d39zq7d3-ezremove-19df06068ba449533a17847637545436-480-0.webp"
+      ]
+    },
+    {
+      "id": "345238277",
+      "name": "REMERA CLASICA GRIS TOPO - MANGA LARGA",
+      "color": "Gris topo",
+      "family": "larga",
+      "url": "https://www.tetelestai.com.ar/productos/remera-clasica-premium-gris-topo-manga-larga-13opi",
+      "verified": "Tiendanube API 2026-12-17",
+      "image": "img/outfit/producto-345238277.webp",
+      "pageVerified": true,
+      "imageSource": "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_viebviviebvivieb-ezremove-e6b344f24fb318507c17844727644055-640-0.webp",
+      "references": [
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_viebviviebvivieb-ezremove-e6b344f24fb318507c17844727644055-640-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_viebviviebvivieb-ezremove-e6b344f24fb318507c17844727644055-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_f8ixwlf8ixwlf8ix-ezremove-03ba078ad02a29f30817838060795198-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_swkdsiswkdsiswkd-ezremove-5931f75e365667859a17838061723936-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_1fbt661fbt661fbt-ezremove-cfddb6cda8b112886817838062857397-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/3-d36255c064b8cf35c417906129622891-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-bfd99c55074b63d6ef17906132357831-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_q7d39zq7d39zq7d3-ezremove-19df06068ba449533a17847637545436-480-0.webp"
+      ]
+    },
+    {
+      "id": "345236366",
+      "name": "REMERA CLASICA NEGRA - MANGA LARGA",
+      "color": "Negra",
+      "family": "larga",
+      "url": "https://www.tetelestai.com.ar/productos/remera-clasica-premium-negra-manga-larga-s6wa3",
+      "verified": "Tiendanube API 2026-12-17",
+      "image": "img/outfit/producto-345236366.webp",
+      "pageVerified": true,
+      "imageSource": "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_gm181lgm181lgm18-ezremove-05f4504b332eeef1ef17844729533261-640-0.webp",
+      "references": [
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_gm181lgm181lgm18-ezremove-05f4504b332eeef1ef17844729533261-640-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_gm181lgm181lgm18-ezremove-05f4504b332eeef1ef17844729533261-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_f8ixwlf8ixwlf8ix-ezremove-03ba078ad02a29f30817838060795198-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_swkdsiswkdsiswkd-ezremove-5931f75e365667859a17838061723936-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_1fbt661fbt661fbt-ezremove-cfddb6cda8b112886817838062857397-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/3-d36255c064b8cf35c417906129622891-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-bfd99c55074b63d6ef17906132357831-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_q7d39zq7d39zq7d3-ezremove-19df06068ba449533a17847637545436-480-0.webp"
+      ]
+    },
+    {
+      "id": "295682745",
+      "name": "JOGGER LISO BEIGE",
+      "color": "Beige",
+      "family": "liso",
+      "url": "https://www.tetelestai.com.ar/productos/jogger-liso-beige",
+      "verified": "Tiendanube API 2026-12-17",
+      "image": "img/outfit/producto-295682745.webp",
+      "pageVerified": true,
+      "imageSource": "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_1fbt661fbt661fbt-ezremove-cfddb6cda8b112886817838062857397-640-0.webp",
+      "references": [
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_1fbt661fbt661fbt-ezremove-cfddb6cda8b112886817838062857397-640-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_1fbt661fbt661fbt-ezremove-cfddb6cda8b112886817838062857397-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_f8ixwlf8ixwlf8ix-ezremove-03ba078ad02a29f30817838060795198-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_swkdsiswkdsiswkd-ezremove-5931f75e365667859a17838061723936-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/3-d36255c064b8cf35c417906129622891-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-bfd99c55074b63d6ef17906132357831-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_q7d39zq7d39zq7d3-ezremove-19df06068ba449533a17847637545436-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/6-d268eb149962527d3617906133734932-480-0.webp"
+      ]
+    },
+    {
+      "id": "365088457",
+      "name": "JOGGER LISO GRIS",
+      "color": "Gris",
+      "family": "liso",
+      "url": "https://www.tetelestai.com.ar/productos/jogger-liso-gris-witff",
+      "verified": "Tiendanube API 2026-12-17",
+      "image": "img/outfit/producto-365088457.webp",
+      "pageVerified": true,
+      "imageSource": "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_z9sd1dz9sd1dz9sd-274370fd6ddbd4a89a17883926640846-640-0.webp",
+      "references": [
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_z9sd1dz9sd1dz9sd-274370fd6ddbd4a89a17883926640846-640-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_z9sd1dz9sd1dz9sd-274370fd6ddbd4a89a17883926640846-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_swkdsiswkdsiswkd-ezremove-5931f75e365667859a17838061723936-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_1fbt661fbt661fbt-ezremove-cfddb6cda8b112886817838062857397-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/3-d36255c064b8cf35c417906129622891-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-bfd99c55074b63d6ef17906132357831-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_q7d39zq7d39zq7d3-ezremove-19df06068ba449533a17847637545436-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/6-d268eb149962527d3617906133734932-480-0.webp"
+      ]
+    },
+    {
+      "id": "295683217",
+      "name": "JOGGER LISO NEGRO",
+      "color": "Negro",
+      "family": "liso",
+      "url": "https://www.tetelestai.com.ar/productos/jogger-liso-negro",
+      "verified": "Tiendanube API 2026-12-17",
+      "image": "img/outfit/producto-295683217.webp",
+      "pageVerified": true,
+      "imageSource": "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_swkdsiswkdsiswkd-ezremove-5931f75e365667859a17838061723936-640-0.webp",
+      "references": [
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_swkdsiswkdsiswkd-ezremove-5931f75e365667859a17838061723936-640-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_swkdsiswkdsiswkd-ezremove-5931f75e365667859a17838061723936-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_f8ixwlf8ixwlf8ix-ezremove-03ba078ad02a29f30817838060795198-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_1fbt661fbt661fbt-ezremove-cfddb6cda8b112886817838062857397-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/3-d36255c064b8cf35c417906129622891-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-bfd99c55074b63d6ef17906132357831-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_q7d39zq7d39zq7d3-ezremove-19df06068ba449533a17847637545436-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/6-d268eb149962527d3617906133734932-480-0.webp"
+      ]
+    },
+    {
+      "id": "295683784",
+      "name": "JOGGER LISO VERDE",
+      "color": "Verde",
+      "family": "liso",
+      "url": "https://www.tetelestai.com.ar/productos/jogger-liso-verde",
+      "verified": "Tiendanube API 2026-12-17",
+      "image": "img/outfit/producto-295683784.webp",
+      "pageVerified": true,
+      "imageSource": "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_f8ixwlf8ixwlf8ix-ezremove-03ba078ad02a29f30817838060795198-640-0.webp",
+      "references": [
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_f8ixwlf8ixwlf8ix-ezremove-03ba078ad02a29f30817838060795198-640-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_f8ixwlf8ixwlf8ix-ezremove-03ba078ad02a29f30817838060795198-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_swkdsiswkdsiswkd-ezremove-5931f75e365667859a17838061723936-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_1fbt661fbt661fbt-ezremove-cfddb6cda8b112886817838062857397-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/3-d36255c064b8cf35c417906129622891-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/2-bfd99c55074b63d6ef17906132357831-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_q7d39zq7d39zq7d3-ezremove-19df06068ba449533a17847637545436-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/6-d268eb149962527d3617906133734932-480-0.webp"
+      ]
+    },
+    {
+      "id": "371179114",
+      "name": "REMERA OVERSIZE ARENA",
+      "color": "Arena",
+      "family": "oversize",
+      "url": "https://www.tetelestai.com.ar/productos/remera-oversize-arena-1tkg5",
+      "verified": "Tiendanube API 2026-12-17",
+      "image": "img/outfit/producto-371179114.webp",
+      "pageVerified": true,
+      "imageSource": "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_kpy4g5kpy4g5kpy4-34829aab773111e8c917908653363128-640-0.webp",
+      "references": [
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_kpy4g5kpy4g5kpy4-34829aab773111e8c917908653363128-640-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_kpy4g5kpy4g5kpy4-34829aab773111e8c917908653363128-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_tgbudvtgbudvtgbu-d3fd71de8cd2fb20be17908655990865-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_v7muc3v7muc3v7mu-3823f58fdce3258de917908660446683-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_yq1e08yq1e08yq1e-1a5edb55665ffa8e2717908657479683-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_f8ixwlf8ixwlf8ix-ezremove-03ba078ad02a29f30817838060795198-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_swkdsiswkdsiswkd-ezremove-5931f75e365667859a17838061723936-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_1fbt661fbt661fbt-ezremove-cfddb6cda8b112886817838062857397-480-0.webp"
+      ]
+    },
+    {
+      "id": "371178209",
+      "name": "REMERA OVERSIZE GRIS PLOMO",
+      "color": "Gris plomo",
+      "family": "oversize",
+      "url": "https://www.tetelestai.com.ar/productos/remera-oversize-manteca-copia-16eks",
+      "verified": "Tiendanube API 2026-12-17",
+      "image": "img/outfit/producto-371178209.webp",
+      "pageVerified": true,
+      "imageSource": "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_yq1e08yq1e08yq1e-1a5edb55665ffa8e2717908657479683-640-0.webp",
+      "references": [
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_yq1e08yq1e08yq1e-1a5edb55665ffa8e2717908657479683-640-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_yq1e08yq1e08yq1e-1a5edb55665ffa8e2717908657479683-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_kpy4g5kpy4g5kpy4-34829aab773111e8c917908653363128-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_tgbudvtgbudvtgbu-d3fd71de8cd2fb20be17908655990865-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_v7muc3v7muc3v7mu-3823f58fdce3258de917908660446683-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_f8ixwlf8ixwlf8ix-ezremove-03ba078ad02a29f30817838060795198-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_swkdsiswkdsiswkd-ezremove-5931f75e365667859a17838061723936-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_1fbt661fbt661fbt-ezremove-cfddb6cda8b112886817838062857397-480-0.webp"
+      ]
+    },
+    {
+      "id": "371176991",
+      "name": "REMERA OVERSIZE MANTECA",
+      "color": "Manteca",
+      "family": "oversize",
+      "url": "https://www.tetelestai.com.ar/productos/remera-oversize-manteca-nifi7",
+      "verified": "Tiendanube API 2026-12-17",
+      "image": "img/outfit/producto-371176991.webp",
+      "pageVerified": true,
+      "imageSource": "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_v7muc3v7muc3v7mu-3823f58fdce3258de917908660446683-640-0.webp",
+      "references": [
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_v7muc3v7muc3v7mu-3823f58fdce3258de917908660446683-640-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_v7muc3v7muc3v7mu-3823f58fdce3258de917908660446683-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_kpy4g5kpy4g5kpy4-34829aab773111e8c917908653363128-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_tgbudvtgbudvtgbu-d3fd71de8cd2fb20be17908655990865-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_yq1e08yq1e08yq1e-1a5edb55665ffa8e2717908657479683-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_f8ixwlf8ixwlf8ix-ezremove-03ba078ad02a29f30817838060795198-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_swkdsiswkdsiswkd-ezremove-5931f75e365667859a17838061723936-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_1fbt661fbt661fbt-ezremove-cfddb6cda8b112886817838062857397-480-0.webp"
+      ]
+    },
+    {
+      "id": "371178844",
+      "name": "REMERA OVERSIZE NEGRA",
+      "color": "Negra",
+      "family": "oversize",
+      "url": "https://www.tetelestai.com.ar/productos/remera-oversize-negra-10gx2",
+      "verified": "Tiendanube API 2026-12-17",
+      "image": "img/outfit/producto-371178844.webp",
+      "pageVerified": true,
+      "imageSource": "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_tgbudvtgbudvtgbu-d3fd71de8cd2fb20be17908655990865-640-0.webp",
+      "references": [
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_tgbudvtgbudvtgbu-d3fd71de8cd2fb20be17908655990865-640-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_tgbudvtgbudvtgbu-d3fd71de8cd2fb20be17908655990865-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_kpy4g5kpy4g5kpy4-34829aab773111e8c917908653363128-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_v7muc3v7muc3v7mu-3823f58fdce3258de917908660446683-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_yq1e08yq1e08yq1e-1a5edb55665ffa8e2717908657479683-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_f8ixwlf8ixwlf8ix-ezremove-03ba078ad02a29f30817838060795198-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_swkdsiswkdsiswkd-ezremove-5931f75e365667859a17838061723936-480-0.webp",
+        "https://acdn-us.mitiendanube.com/stores/006/389/507/products/gemini_generated_image_1fbt661fbt661fbt-ezremove-cfddb6cda8b112886817838062857397-480-0.webp"
+      ]
+    }
+  ]
+}

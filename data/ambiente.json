@@ -1,0 +1,5 @@
+{
+  "modo": "navidad",
+  "opciones": ["auto", "navidad", "verano", "otono", "invierno", "primavera"],
+  "calendario": "Argentina: Navidad del 1 de diciembre al 6 de enero; estaciones del hemisferio sur."
+}
