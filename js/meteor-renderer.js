@@ -1,16 +1,10 @@
 // Video gráfico original, sin audio ni servicios externos.
+const period=12;
+const heights=[.04,.38,.69,.18,.51,.1,.61,.28,.73,.06,.44,.24];
+const shots=heights.map((y,i)=>({at:i,d:2.8+(i%3)*.15,y,drop:.16+(i%4)*.025,reverse:i%3===1,seed:i+1}));
 export function dibujarMeteoros(canvas,seconds){
  const c=canvas.getContext('2d'),w=canvas.width,h=canvas.height;
  c.clearRect(0,0,w,h);c.fillStyle='#fff';c.fillRect(0,0,w,h);
- const period=12;
- const shots=[
-  {at:0,d:2.8,y:.08,drop:.25,reverse:false,seed:1},
-  {at:2.2,d:3.1,y:.34,drop:.18,reverse:true,seed:2},
-  {at:4.5,d:2.7,y:.6,drop:.17,reverse:false,seed:3},
-  {at:6.6,d:3.2,y:.17,drop:.23,reverse:false,seed:4},
-  {at:9,d:2.9,y:.69,drop:.16,reverse:true,seed:5},
-  {at:10.8,d:3,y:.37,drop:.22,reverse:false,seed:6}
- ];
  const random=n=>{const x=Math.sin(n*127.1)*43758.5453;return x-Math.floor(x);};
  function glow(x,y,r,alpha){
   const g=c.createRadialGradient(x,y,0,x,y,r);
