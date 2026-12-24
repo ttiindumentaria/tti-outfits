@@ -104,5 +104,5 @@ try{
   state=seleccionUnica(saved,products);
   biblioteca=crearBiblioteca(root,products,p=>{elegirPrenda(state,esSuperior(p)?'top':'bottom',p.id,products);editorTab=esSuperior(p)?'top':'bottom';state.step=2;render();update();});
   render();view=crearVista(root.querySelector('#outfitCanvas'),text=>{status.textContent=text;});update();
-  entry.disabled=false;entry.textContent='Armá tu outfit →';if(location.hash==='#outfit')show();
-}catch(error){status.textContent='No pudimos cargar los modelos. Recargá la página para reintentar.';entry.textContent='No se pudo cargar Armá tu outfit';console.error(error);}
+  entry.disabled=false;entry.querySelector('.cta-main').textContent='Armá tu outfit';if(location.hash==='#outfit')show();
+}catch(error){status.textContent='No pudimos cargar los modelos. Recargá la página para reintentar.';entry.querySelector('.cta-main').textContent='No se pudo cargar Armá tu outfit';console.error(error);}
