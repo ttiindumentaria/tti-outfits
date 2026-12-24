@@ -98,4 +98,10 @@ html[data-ambiente] .ou-library-dialog { background:#fff; }
  .outfit-shell .ou-layout { grid-template-columns:1fr 1fr; grid-template-rows:minmax(0,1fr); }
  .outfit-shell .ou-editor { max-height:none; height:100%; }
 }
+/* Talle y compra se recorre como una sola página, sin paneles con scroll propio. */
+.outfit-shell[data-outfit-step="3"] { overflow:auto; grid-template-rows:auto auto auto; align-content:start; }
+.outfit-shell[data-outfit-step="3"] .ou-layout { display:flex; flex-direction:column; height:max-content; min-height:max-content; max-width:760px; }
+.outfit-shell[data-outfit-step="3"] .ou-preview { position:relative; top:auto; flex:none; height:clamp(300px,calc(var(--ou-screen-height,100svh) * .55),520px); }
+.outfit-shell[data-outfit-step="3"] .ou-editor { flex:none; height:auto; min-height:max-content; max-height:none; overflow:visible; }
+.outfit-shell[data-outfit-step="3"] .ou-bottom-actions { position:static; }
 @media(prefers-reduced-motion:reduce) { .outfit-shell *, .ou-library-option { transition:none!important; scroll-behavior:auto!important; } }

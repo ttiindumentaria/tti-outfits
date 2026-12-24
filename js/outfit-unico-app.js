@@ -49,7 +49,7 @@ function update(){
   status.textContent='Actualizando tu look…';view.actualizar({...state},top,bottom);save();
 }
 function step(value){
-  state.step=Math.max(2,Math.min(3,value));render();save();root.querySelector('.ou-editor').scrollTop=0;
+  state.step=Math.max(2,Math.min(3,value));render();save();root.scrollTop=0;root.querySelector('.ou-editor').scrollTop=0;
 }
 function show(){if(!products)return;stabilizeMobileLayout();TTI.nav.ocultarTodas();root.style.display='grid';location.hash='outfit';render();update();window.scrollTo(0,0);}
 function calculate(group){
