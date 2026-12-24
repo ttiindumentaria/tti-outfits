@@ -1,0 +1,24 @@
+{
+  "tool": "image_gen incorporado",
+  "file": "img/navidad-bolas-letras.png",
+  "prompt": "Use case: product-mockup. Generate a high-resolution SQUARE 2048x2048 transparent PNG SPRITE ATLAS containing exactly SIXTEEN INDIVIDUAL hyperreal Christmas glass baubles in an EXACT 4-column by 4-row uniform grid, each 512x512 cell. This will be split into independent loose baubles by a website, so every cell must have ONE centered complete sphere with metal cap and tiny hanging loop fully inside its cell with generous transparent margins, no touching other cells. No garland, NO branches, no background, no grid lines or borders. Each bauble has one large clearly printed character, exact case and order. Row1 left-to-right: T E T E. Row2: L E S T. Row3: A I T T. Row4: lowercase i WITH DOT, uppercase U, lowercase n, lowercase o. Together the first ten spell TETELESTAI and the last six TTi Uno. NO numerals, no extra text, no extra balls. Sphere body should occupy approximately 360x360 pixels centered in cell at x256 y284; metal cap and loop above sphere, no part outside the 512x512 cell. Alternate rich champagne gold, deep forest green and muted burgundy colors, elegant restrained luxury Christmas. Ivory or warm cream letters highly readable centered on each ball, large, no decorative illegible script. Hyperreal glass and satin metallic texture, real specular studio reflections, natural soft shadow within object only, realistic cap engraving, physically coherent 3D sphere photographed with softbox; not cartoon/illustration. Genuine transparent alpha around each object. Before render check 16 count, 4x4 uniform exact cell placement, each character correct, all caps/loops and balls UNCROPPED, crisp edges and photographic material realism.",
+  "letters": [
+    "T",
+    "E",
+    "T",
+    "E",
+    "L",
+    "E",
+    "S",
+    "T",
+    "A",
+    "I",
+    "T",
+    "T",
+    "i",
+    "U",
+    "n",
+    "o"
+  ],
+  "layout": "Esferas sueltas repartidas en las cuatro esquinas, sin guirnaldas."
+}

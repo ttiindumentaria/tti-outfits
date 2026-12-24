@@ -1,0 +1,53 @@
+/* Letras fotográficas independientes, sin ramas ni renglones de adornos. */
+.bolas-esquina { --bola:64px; position:absolute; width:clamp(70px,calc((100vw - 440px)/2 - 30px),260px); height:200px; opacity:.72; }
+.bolas-superior-izquierda { top:10px; left:10px; }
+.bolas-superior-derecha { top:10px; right:10px; }
+.bolas-inferior-izquierda { bottom:10px; left:10px; }
+.bolas-inferior-derecha { bottom:10px; right:10px; }
+.portada-bola { position:absolute; display:block; width:var(--bola); height:var(--bola); left:calc(var(--x) * (100% - var(--bola))); top:calc(var(--y) * (100% - var(--bola))); background-image:url('/img/navidad-bolas-letras.png'); background-size:400% 400%; background-position:var(--col) var(--row); background-repeat:no-repeat; }
+
+/* El tamaño del logo y el de su ventana se reducen juntos, sin cortar letras. */
+.portada .wordmark { --marca:.9; width:calc(210px * var(--marca)); height:calc(56px * var(--marca)); margin:0 auto 8px; }
+.portada .wordmark img { width:calc(756px * var(--marca)); left:calc(-273px * var(--marca)); top:calc(-23px * var(--marca)); height:auto; }
+.portada .footmark { --marca-pie:.9; width:calc(114px * var(--marca-pie)); height:calc(30px * var(--marca-pie)); }
+.portada .footmark img { width:calc(408px * var(--marca-pie)); left:calc(-147px * var(--marca-pie)); top:calc(-12px * var(--marca-pie)); height:auto; }
+.portada .uno-lockup { height:28px; }
+
+@media(max-width:599px) {
+ .bolas-esquina { --bola:28px; width:68px; height:78px; }
+ .bolas-superior-izquierda,.bolas-superior-derecha { top:5px; }
+ .bolas-inferior-izquierda,.bolas-inferior-derecha { bottom:5px; }
+ .bolas-superior-izquierda,.bolas-inferior-izquierda { left:4px; }
+ .bolas-superior-derecha,.bolas-inferior-derecha { right:4px; }
+}
+@media(max-height:760px) {
+ .portada .wordmark { --marca:.82; }
+ .portada .footmark { --marca-pie:.85; }
+}
+@media(max-width:599px) and (max-height:660px) {
+ .portada .wordmark { --marca:.76; }
+ .bolas-esquina { --bola:20px; width:68px; height:42px; }
+ .portada-bola:nth-child(3) { left:calc(.5 * (100% - var(--bola))); top:0; }
+ .portada-bola:nth-child(4) { left:calc(.25 * (100% - var(--bola))); top:calc(100% - var(--bola)); }
+ .portada-bola:nth-child(5) { left:calc(.75 * (100% - var(--bola))); top:calc(100% - var(--bola)); }
+ .bolas-esquina .portada-bola:nth-child(2) { left:calc(100% - var(--bola)); top:0; }
+ .bolas-superior-derecha .portada-bola:nth-child(3),.bolas-inferior-derecha .portada-bola:nth-child(3) { top:calc(100% - var(--bola)); }
+}
+@media(min-width:600px) and (max-height:550px) {
+ .portada main { max-width:900px; display:grid; grid-template-columns:1fr 1.2fr; grid-template-rows:1fr auto; gap:16px 30px; padding:36px 30px; align-items:center; }
+ .portada header { grid-column:1; grid-row:1; }
+ .portada footer { grid-column:1; grid-row:2; }
+ .portada nav { grid-column:2; grid-row:1 / 3; }
+ .bolas-esquina { --bola:20px; width:104px; height:32px; opacity:.65; }
+ .bolas-superior-izquierda,.bolas-superior-derecha { top:1px; }
+ .bolas-inferior-izquierda,.bolas-inferior-derecha { bottom:1px; }
+ .bolas-esquina .portada-bola:nth-child(1) { left:0; top:0; }
+ .bolas-esquina .portada-bola:nth-child(2) { left:calc(100% - var(--bola)); top:0; }
+ .bolas-esquina .portada-bola:nth-child(3) { left:calc(.5 * (100% - var(--bola))); top:0; }
+ .bolas-esquina .portada-bola:nth-child(4) { left:calc(.25 * (100% - var(--bola))); top:calc(100% - var(--bola)); }
+ .bolas-esquina .portada-bola:nth-child(5) { left:calc(.75 * (100% - var(--bola))); top:calc(100% - var(--bola)); }
+ .bolas-superior-derecha .portada-bola:nth-child(3),.bolas-inferior-derecha .portada-bola:nth-child(3) { top:calc(100% - var(--bola)); }
+}
+@media(max-width:599px) and (max-height:600px) { .bolas-esquina { --bola:18px; height:36px; } .bolas-inferior-izquierda,.bolas-inferior-derecha { bottom:3px; } }
+.portada-estrellas video,.portada-estrellas canvas { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; mix-blend-mode:multiply; pointer-events:none; }
+.portada-estrellas [hidden] { display:none; }

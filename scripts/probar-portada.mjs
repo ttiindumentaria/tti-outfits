@@ -6,6 +6,12 @@ const root=new URL('../',import.meta.url);
 const read=path=>readFile(new URL(path,root),'utf8');
 const html=await read('index.html'),app=await read('tti-uno/index.html');
 const code=await read('js/portada.js');
+for(const orientation of ['horizontal','vertical']){
+ const video=await readFile(new URL(`img/estrellas-doradas-${orientation}.webm`,root));
+ assert.equal(video.subarray(0,4).toString('hex'),'1a45dfa3');
+ assert(video.length>10000&&video.length<2000000);
+}
+assert.match(html,/<video[^>]*autoplay[^>]*muted[^>]*loop[^>]*playsinline/);
 function navigate(search='',hash=''){
  const links={tiendaLink:{href:'https://www.tetelestai.com.ar/?utm_source=instagram&utm_medium=bio&utm_campaign=tti_bio'},ttiUnoLink:{href:'/tti-uno'}};
  let redirect;

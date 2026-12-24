@@ -9,3 +9,80 @@ footer{text-align:center;margin-top:25px;font-size:12px;color:#656565}.footmark{
 @media(max-width:360px){main{padding-inline:16px;padding-top:22px}header{margin-bottom:22px}.link{min-height:67px;padding:10px 12px}.link.uno{padding-left:17px}.sub{font-size:13px}.tag{font-size:13px}}
 @media(min-width:600px){main{padding-top:64px}header{margin-bottom:36px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* El mismo ambiente estacional que TTi Uno, sobre la portada blanca. */
+html[data-ambiente] body.portada {
+  position:relative; isolation:isolate;
+  background-color:#fff;
+  background-image:radial-gradient(ellipse 240px 260px at 0 0,#c5b88e0c,transparent 85%),radial-gradient(ellipse 220px 300px at 100% 100%,#91a48a0a,transparent 85%);
+}
+.portada::before,.portada::after {
+  content:''; position:fixed; pointer-events:none; z-index:0;
+  width:clamp(210px,28vw,360px); aspect-ratio:1;
+  background:var(--ambiente-dibujo) center / contain no-repeat;
+  opacity:.58;
+}
+.portada::before { top:-24px; left:-28px; transform:rotate(-7deg); }
+.portada::after { right:-32px; bottom:-24px; transform:rotate(178deg); opacity:.38; }
+.portada main {
+  position:relative; z-index:1;
+  background:linear-gradient(to right,#fff0,#fffffff5 12%,#fff 28%,#fff 72%,#fffffff5 88%,#fff0);
+}
+@media(max-width:599px) {
+  .portada::before,.portada::after { width:185px; }
+  .portada::before { top:-16px; left:-28px; opacity:.58; }
+  .portada::after { right:-30px; bottom:-20px; opacity:.4; }
+}
+@media(max-width:360px) {
+  .portada::before,.portada::after { width:160px; }
+  .portada::before { left:-24px; }
+  .portada::after { right:-25px; }
+}
+
+/* Decoración fotográfica con letras, siempre detrás del contenido. */
+html[data-ambiente=navidad] .portada::before,
+html[data-ambiente=navidad] .portada::after { display:none; }
+.portada-ambiente { position:fixed; inset:0; overflow:hidden; pointer-events:none; z-index:0; }
+html:not([data-ambiente=navidad]) .portada-ambiente { display:none; }
+.portada-guirnalda,.portada-guirnalda-uno { position:absolute; height:auto; object-fit:contain; }
+.portada-guirnalda { width:min(43vw,600px); top:-26px; left:0; opacity:.68; }
+.portada-guirnalda-uno { width:min(32vw,400px); right:10px; bottom:2px; opacity:.64; }
+.portada-estrellas { position:absolute; inset:0; overflow:hidden; }
+/* Toda la portada cabe en la ventana; las alturas se adaptan, sin recortar botones. */
+.portada main { background:none; height:100svh; min-height:0; display:flex; flex-direction:column; justify-content:center; gap:clamp(9px,1.6svh,16px); padding:clamp(64px,9svh,90px) 22px clamp(46px,7svh,70px); }
+.portada header,.portada footer { margin:0; flex-shrink:0; }
+.portada nav { gap:clamp(7px,1.2svh,12px); flex-shrink:0; }
+.portada .link { min-height:clamp(58px,8.5svh,72px); padding-block:10px; }
+@media(max-width:599px) {
+ .portada-guirnalda { width:calc(100% - 12px); top:-40px; left:6px; opacity:.68; }
+ .portada-guirnalda-uno { width:230px; bottom:2px; right:6px; opacity:.64; }
+ .portada main { background:none; }
+}
+@media(max-height:760px) {
+ .portada main { padding-top:66px; padding-bottom:44px; gap:10px; }
+ .portada .wordmark { height:48px; margin-bottom:8px; }
+ .portada header h1 { font-size:20px; }
+ .portada .tag { margin-top:7px; font-size:13px; line-height:1.4; }
+ .portada .link { min-height:56px; padding-block:8px; }
+ .portada nav { gap:8px; }
+ .portada .sub { font-size:12px; }
+ .portada .footmark { margin-bottom:5px; }
+ .portada .slogan { font-size:14px; margin-bottom:3px; }
+ .portada .small { font-size:12px; }
+}
+@media(max-height:660px) {
+ .portada main { padding-top:48px; padding-bottom:30px; padding-inline:18px; gap:8px; }
+ .portada .wordmark { width:168px; height:42px; margin-bottom:6px; }
+ .portada .wordmark img { width:605px; left:-218px; top:-18px; }
+ .portada header h1 { font-size:18px; }
+ .portada .tag { font-size:12px; margin-top:5px; }
+ .portada .link { min-height:48px; padding:6px 12px; }
+ .portada .title { font-size:15px; }
+ .portada .sub { font-size:11px; line-height:1.2; margin-top:2px; }
+ .portada nav { gap:6px; }
+ .portada .footmark { height:24px; margin-bottom:3px; }
+ .portada .slogan { font-size:13px; }
+ .portada .small { font-size:11px; }
+ .portada-guirnalda { max-width:260px; top:-32px; opacity:.64; }
+ .portada-guirnalda-uno { width:150px; opacity:.64; bottom:2px; }
+}

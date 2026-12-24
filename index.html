@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-ambiente="navidad">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,10 +7,44 @@
   <title>TETELESTAI | Enlaces oficiales</title>
   <meta name="description" content="Vestirte bien puede ser simple. Entrá a la tienda TETELESTAI, creá tus outfits y encontrá tu talle con TTi Uno.">
   <link rel="icon" href="/favicon.ico">
-  <link rel="stylesheet" href="/css/portada.css?v=1">
+  <link rel="stylesheet" href="/css/ambiente.css?v=3">
+  <link rel="stylesheet" href="/css/portada.css?v=4">
+  <link rel="stylesheet" href="/css/portada-festiva.css?v=2">
+  <script type="module" src="/js/portada-video.js?v=1"></script>
+  <script type="module" src="/js/ambiente.js?v=1"></script>
   <script src="/js/portada.js?v=1" defer></script>
 </head>
-<body>
+<body class="portada">
+  <div class="portada-ambiente" aria-hidden="true">
+    <div class="bolas-esquina bolas-superior-izquierda">
+      <span class="portada-bola" style="--col:0%;--row:0%;--x:0;--y:0"></span>
+      <span class="portada-bola" style="--col:33.3333%;--row:0%;--x:1;--y:.18"></span>
+      <span class="portada-bola" style="--col:66.6667%;--row:0%;--x:.05;--y:.5"></span>
+      <span class="portada-bola" style="--col:100%;--row:0%;--x:.95;--y:.65"></span>
+      <span class="portada-bola" style="--col:0%;--row:33.3333%;--x:.1;--y:1"></span>
+    </div>
+    <div class="bolas-esquina bolas-inferior-izquierda">
+      <span class="portada-bola" style="--col:33.3333%;--row:33.3333%;--x:.1;--y:0"></span>
+      <span class="portada-bola" style="--col:66.6667%;--row:33.3333%;--x:.95;--y:.18"></span>
+      <span class="portada-bola" style="--col:100%;--row:33.3333%;--x:0;--y:.5"></span>
+      <span class="portada-bola" style="--col:0%;--row:66.6667%;--x:1;--y:.65"></span>
+      <span class="portada-bola" style="--col:33.3333%;--row:66.6667%;--x:.15;--y:1"></span>
+    </div>
+    <div class="bolas-esquina bolas-superior-derecha">
+      <span class="portada-bola" style="--col:66.6667%;--row:66.6667%;--x:1;--y:0"></span>
+      <span class="portada-bola" style="--col:100%;--row:66.6667%;--x:.1;--y:.3"></span>
+      <span class="portada-bola" style="--col:0%;--row:100%;--x:.8;--y:.8"></span>
+    </div>
+    <div class="bolas-esquina bolas-inferior-derecha">
+      <span class="portada-bola" style="--col:33.3333%;--row:100%;--x:.9;--y:0"></span>
+      <span class="portada-bola" style="--col:66.6667%;--row:100%;--x:.1;--y:.5"></span>
+      <span class="portada-bola" style="--col:100%;--row:100%;--x:.8;--y:1"></span>
+    </div>
+    <div class="portada-estrellas">
+      <video id="estrellasVideo" autoplay muted loop playsinline preload="auto" disablepictureinpicture tabindex="-1"></video>
+      <canvas id="estrellasAlternativa" hidden></canvas>
+    </div>
+  </div>
   <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true"><defs>
     <symbol id="bag" viewBox="0 0 24 24"><path d="M4 8h16l1 13H3L4 8Z"/><path d="M8 9V6a4 4 0 0 1 8 0v3"/></symbol>
     <symbol id="chat" viewBox="0 0 24 24"><path d="M21 11.5a9 9 0 0 1-13 8L3 21l1.5-4.8A9 9 0 1 1 21 11.5Z"/><path d="M8 8c0 4 4 7 7 7l1-2-2-1-1 1a7 7 0 0 1-3-3l1-1-1-2z"/></symbol>

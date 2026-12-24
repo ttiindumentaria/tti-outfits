@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><title>Crear videos locales de estrellas</title>
+<style>body{font:16px sans-serif;padding:24px}canvas{width:360px;max-height:400px;object-fit:contain;border:1px solid #ccc}button,a{display:inline-block;padding:12px;margin:12px;background:#ead9a7;color:#222}a[hidden]{display:none}</style>
+<h1>Estrellas fugaces doradas</h1><p id="status">Creación local, sin servicios externos y sin audio.</p>
+<button id="crear">Crear los dos videos</button><br>
+<canvas id="horizontal" width="1280" height="720"></canvas><canvas id="vertical" width="720" height="1280"></canvas><br>
+<a id="descargar-horizontal" hidden>Descargar horizontal</a><a id="descargar-vertical" hidden>Descargar vertical</a>
+<script type="module">
+import {dibujarMeteoros} from '/js/meteor-renderer.js';
+const status=document.getElementById('status');
+document.getElementById('crear').onclick=async function(){
+ this.disabled=true;
+ try{
+  const canvases=['horizontal','vertical'].map(id=>document.getElementById(id));
+  const mime=['video/webm;codecs=vp9','video/webm;codecs=vp8','video/webm'].find(t=>MediaRecorder.isTypeSupported(t));
+  if(!mime)throw Error('El navegador no admite grabación WebM.');
+  const captures=canvases.map(canvas=>{
+   const stream=canvas.captureStream(30),recorder=new MediaRecorder(stream,{mimeType:mime,videoBitsPerSecond:2200000}),chunks=[];
+   const done=new Promise(resolve=>{recorder.ondataavailable=e=>{if(e.data.size)chunks.push(e.data);};recorder.onstop=()=>{stream.getTracks().forEach(t=>t.stop());resolve(new Blob(chunks,{type:'video/webm'}));};});
+   dibujarMeteoros(canvas,0);recorder.start();return {recorder,done};
+  });
+  const start=performance.now();
+  await new Promise(resolve=>{function frame(now){const elapsed=(now-start)/1000;canvases.forEach(c=>dibujarMeteoros(c,elapsed));status.textContent=`Creando videos: ${Math.min(100,Math.round(elapsed/12*100))}%`;if(elapsed<12)requestAnimationFrame(frame);else resolve();}requestAnimationFrame(frame);});
+  captures.forEach(c=>c.recorder.stop());
+  const blobs=await Promise.all(captures.map(c=>c.done));
+  for(let i=0;i<blobs.length;i++){
+   const type=i?'vertical':'horizontal',name='estrellas-doradas-'+type+'.webm';
+   const saved=await fetch('/__local_media/'+name,{method:'POST',headers:{'Content-Type':'video/webm'},body:blobs[i]});
+   if(!saved.ok)throw Error('No se pudo guardar '+name);
+   const a=document.getElementById('descargar-'+type);a.href='/img/'+name;a.textContent='Ver video '+type;a.hidden=false;
+  }
+  status.textContent='Guardados en img/: dos videos de 12 segundos, sin audio.';
+ }catch(error){status.textContent=error.message;this.disabled=false;}
+};
+</script></html>
