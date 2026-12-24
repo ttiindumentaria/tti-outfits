@@ -35,7 +35,7 @@ html[data-ambiente] .welcome { background-color:var(--ambiente-oscuro); }
 html[data-ambiente] .welcome::before { opacity:.42!important; }
 html[data-ambiente] .welcome::after { opacity:.28!important; }
 /* Remove older decorations on controls and headers: scenery belongs only to the background. */
-html[data-ambiente] .fiestas-tira,html[data-ambiente] .fiestas-fuegos,
+html[data-ambiente] .fiestas-tira,
 html[data-ambiente] .fiestas-detalle,html[data-ambiente] .talle-header-premium::after,
 html[data-ambiente] .welcome-actions::before { display:none; }
 html[data-ambiente]:not([data-ambiente=navidad]) .fiestas-mensajes { visibility:hidden; }

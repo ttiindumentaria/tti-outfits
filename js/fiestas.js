@@ -146,7 +146,7 @@
   var zonaDestello = 0;
   function lanzarDestello() {
     clearTimeout(proximoDestello);
-    if(document.documentElement.dataset.ambiente)return;
+    if(document.documentElement.dataset.ambiente && document.documentElement.dataset.ambiente!=='navidad')return;
     if (!document.hidden) {
       Array.prototype.some.call(pantallas, function(pantalla) {
         if (getComputedStyle(pantalla).display === 'none') return false;

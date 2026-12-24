@@ -1,4 +1,8 @@
 {
+  "rewrites": [
+    { "source": "/tti-uno", "destination": "/tti-uno/index.html" },
+    { "source": "/tti-uno/", "destination": "/tti-uno/index.html" }
+  ],
   "headers": [
     {
       "source": "/service-worker.js",
