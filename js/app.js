@@ -138,7 +138,14 @@ function initApp() {
   }
 
   // Mostrar bienvenida
-  TTI.nav.mostrarBienvenida();
+  var talleDirecto = new URLSearchParams(window.location.search).get('talle');
+  switch (talleDirecto) {
+    case 'clasica': TTI.nav.irATalleRemera(); break;
+    case 'oversize': TTI.nav.irATalleOversize(); break;
+    case 'jogger': TTI.nav.irATalleJogger(); break;
+    case 'bermuda': TTI.nav.irATalleBermuda(); break;
+    default: TTI.nav.mostrarBienvenida();
+  }
 
   // Carga asíncrona de datos secundarios
   TTI.datos.cargar(function() {
