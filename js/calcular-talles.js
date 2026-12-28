@@ -101,6 +101,7 @@ TTI.talles.remera = {
       }
 
       resBox.style.display = 'block';
+      document.dispatchEvent(new Event('tti:resultado-talle'));
       resBox.focus({ preventScroll: true });
       resBox.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
@@ -176,6 +177,7 @@ TTI.talles.jogger = {
       }
 
       resBox.style.display = "block";
+      document.dispatchEvent(new Event('tti:resultado-talle'));
       resBox.focus({ preventScroll: true });
       resBox.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
@@ -257,6 +259,7 @@ TTI.talles.bermuda = {
       }
 
       resBox.style.display = "block";
+      document.dispatchEvent(new Event('tti:resultado-talle'));
       resBox.focus({ preventScroll: true });
       resBox.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
@@ -332,6 +335,7 @@ TTI.talles.oversize = {
       }
 
       resBox.style.display = 'block';
+      document.dispatchEvent(new Event('tti:resultado-talle'));
       resBox.focus({ preventScroll: true });
       resBox.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });

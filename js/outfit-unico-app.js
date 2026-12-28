@@ -50,8 +50,9 @@ function update(){
 }
 function step(value){
   state.step=Math.max(2,Math.min(3,value));render();save();root.scrollTop=0;root.querySelector('.ou-editor').scrollTop=0;
+  if(state.step===3)document.dispatchEvent(new Event('tti:outfit-listo'));
 }
-function show(){if(!products)return;stabilizeMobileLayout();TTI.nav.ocultarTodas();root.style.display='grid';location.hash='outfit';render();update();window.scrollTo(0,0);}
+function show(){if(!products)return;stabilizeMobileLayout();TTI.nav.ocultarTodas();root.style.display='grid';location.hash='outfit';render();update();window.scrollTo(0,0);document.dispatchEvent(new Event('tti:outfit-iniciado'));}
 function calculate(group){
   save();returnFromCalculator=true;
   const family=product(group).family,screens={clasica:'talleRemeraScreen',oversize:'talleOversizeScreen',larga:'talleRemeraScreen',bermuda:'talleBermudaScreen',liso:'talleJoggerScreen',cargo:'talleJoggerScreen'};

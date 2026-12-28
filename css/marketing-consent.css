@@ -1,0 +1,11 @@
+/* No fixed/absolute overlays: the marketing choice is independent of the app. */
+.tti-privacy { position:relative; z-index:2; width:100%; background:#fff; color:#111; border-bottom:1px solid #cbd5ce; font-family:Inter,Arial,sans-serif; }
+.tti-privacy-inner { max-width:960px; margin:0 auto; padding:4px 16px; text-align:center; }
+.tti-privacy [hidden] { display:none !important; }
+.tti-privacy p { margin:6px 0 8px; font-size:14px; line-height:1.45; color:#282c29; }
+.tti-privacy p a { text-decoration:underline; }
+.tti-privacy-actions { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin:0 0 6px; }
+.tti-privacy button { font:inherit; font-size:14px; color:#234c3b; cursor:pointer; }
+.tti-privacy-actions button { min-height:44px; flex:1 1 130px; max-width:220px; border:1px solid #234c3b; background:#fff; border-radius:6px; padding:8px 12px; font-weight:600; }
+.tti-privacy-settings { background:transparent; border:0; padding:2px 8px; font-size:12px !important; text-decoration:underline; }
+.tti-privacy button:focus-visible { outline:2px solid #234c3b; outline-offset:2px; }
